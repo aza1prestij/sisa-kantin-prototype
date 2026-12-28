@@ -2,7 +2,7 @@
 
 A clickable prototype of the *Sisa Kantin* canteen food-waste weighing platform, drawn for the policy paper **Sustainability Ecosystem Framework for Food Waste in Malaysian Public Schools**. It shows how canteen teams, Eco Warriors, schools, districts and KPM would use the platform that measures waste, tests the 15% gate, 20% target and 25% stretch, and feeds SDG Indicator 12.3.1(b).
 
-**Live:** https://sisa-kantin-prototype.vercel.app
+**Live:** https://sisa-kantin-prototype.vercel.app (deploys automatically from `main` via Vercel)
 
 > **Prototype with sample data.** Every school, figure and date is illustrative. No real school or student data is used. These are the earlier framework screens. The current app design lives in [`aza1prestij/Food-Waste-Management-for-Public-Schools-`](https://github.com/aza1prestij/Food-Waste-Management-for-Public-Schools-) and follows a later brief (Hulu Selangor pilot, 12.2 g per student per day baseline), so the numbers here will not match it.
 

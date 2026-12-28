@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sisa Kantin — Gate evaluator</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1C6B45}a:hover{color:#124A2F}
+button,select,input{font-family:inherit}
+th{text-align:left;font-weight:600}
+</style>
+<link rel="stylesheet" href="/prototype.css">
+<script>if (/[?&]thumb=1/.test(location.search)) document.documentElement.classList.add('pt-thumb');</script>
+</head>
+<body class="pt-web">
+<header class="pt-bar" aria-label="Prototype navigation">
+<a href="/" class="pt-home">Sisa Kantin <span>prototype</span></a>
+<span class="pt-title">11 · Gate evaluator (KPM)</span>
+<nav class="pt-nav"><a href="/w10-district" class="pt-btn">← Prev</a><a href="/w12-sdg-export" class="pt-btn">Next →</a></nav>
+</header>
+<div id="dc-root"><div class="s7">
+<nav aria-label="Dashboard" class="s8">
+<div class="s43">
+<span class="s12"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16"></path><path d="M5 8h14l-2 8H7z"></path></svg></span>
+<span class="s70">Sisa Kantin</span>
+</div>
+<div class="s35">
+<span class="s24">SCHOOL</span>
+<a href="/w07-school-overview" class="s1">Overview</a>
+<a href="/w08-dishes" class="s1">Dishes &amp; headcount</a>
+<a href="/w09-completeness" class="s1">Data completeness</a>
+<span class="s4">DISTRICT · STATE</span>
+<a href="/w10-district" class="s1">Cohort progress</a>
+<span class="s4">NATIONAL · KPM</span>
+<a href="/w11-gates" aria-current="page" class="s10">Gate evaluator</a>
+<a href="/w12-sdg-export" class="s1">SDG 12.3.1(b) export</a>
+</div>
+</nav>
+<main class="s11">
+<header class="s23">
+<div>
+<p class="s44">KPM · Programme Jan 2027 – Jun 2031</p>
+<h1 class="s30">Gate evaluator</h1>
+</div>
+<span class="s16">Sample data · strawman phases</span>
+</header>
+<section class="s57">
+<h2 class="s25">Phases</h2>
+<ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 8px">
+
+<li style="display: flex; flex-direction: column; gap: 2px; border-radius: 12px; padding: 12px; background: #15241D; color: #FFFFFF;">
+<span class="s73">P1 · Gate test</span>
+<span class="s74">District pilot</span>
+<span style="font-size: 12px">Jan–Jun 2027</span>
+<span style="font-size: 12px">12 schools</span>
+</li>
+
+<li class="s14">
+<span class="s73">P2 · Locked</span>
+<span class="s74">District scale-up</span>
+<span style="font-size: 12px">Jul 2027–Jun 2028</span>
+<span style="font-size: 12px">TBD</span>
+</li>
+
+<li class="s14">
+<span class="s73">P3 · Locked</span>
+<span class="s74">State cohorts</span>
+<span style="font-size: 12px">Jul 2028–Jun 2029</span>
+<span style="font-size: 12px">TBD</span>
+</li>
+
+<li class="s14">
+<span class="s73">P4 · Locked</span>
+<span class="s74">Multi-state</span>
+<span style="font-size: 12px">Jul 2029–Jun 2030</span>
+<span style="font-size: 12px">TBD</span>
+</li>
+
+<li class="s14">
+<span class="s73">P5 · Locked</span>
+<span class="s74">National wave 1</span>
+<span style="font-size: 12px">Jul–Dec 2030</span>
+<span style="font-size: 12px">TBD</span>
+</li>
+
+<li class="s14">
+<span class="s73">P6 · Locked</span>
+<span class="s74">Steady state</span>
+<span style="font-size: 12px">Jan–Jun 2031</span>
+<span style="font-size: 12px">~10,000</span>
+</li>
+
+</ol>
+</section>
+<div class="s72">
+<section style="flex: 3 1 480px; min-width: 0; background: #FFFFFF; border: 1px solid #DDE3DA; border-radius: 14px; padding: 18px 20px; display: flex; flex-direction: column; gap: 4px">
+<div style="margin-bottom: 8px">
+<h2 class="s25">Phase 1 gate test · PPD Pilot cohort (12 schools)</h2>
+<p class="s5">Test window: weeks 9–12 of Term 1, 2027 · measured against each school's own 4-week baseline</p>
+</div>
+
+<div class="s32">
+<span class="s29">PASS</span>
+<div style="flex: 1 1 280px">
+<p class="s20">Cohort median reduction</p>
+<p class="s5">Median school at or above the 15% gate</p>
+</div>
+<span class="s93">16.4%</span>
+</div>
+
+<div class="s32">
+<span class="s29">PASS</span>
+<div style="flex: 1 1 280px">
+<p class="s20">Data completeness</p>
+<p class="s5">At least 80% of schools with 80%+ complete data</p>
+</div>
+<span class="s93">11 / 12</span>
+</div>
+
+<div class="s32">
+<span class="s29">PASS</span>
+<div style="flex: 1 1 280px">
+<p class="s20">Baseline validity</p>
+<p class="s5">Every school has a 4-week pre-intervention baseline</p>
+</div>
+<span class="s93">12 / 12</span>
+</div>
+
+<div class="s32">
+<span style="flex: none; width: 72px; text-align: center; font-size: 12px; font-weight: 800; border-radius: 8px; padding: 6px 0; background: #FBEBDD; color: #7A3606;">PENDING</span>
+<div style="flex: 1 1 280px">
+<p class="s20">Independent audit sample</p>
+<p class="s5">3 schools re-weighed by an external assessor</p>
+</div>
+<span class="s93">2 / 3</span>
+</div>
+
+</section>
+<section style="flex: 2 1 300px; min-width: 0; background: #15241D; color: #FFFFFF; border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; color: #F2B37A">DECISION</p>
+<h2 style="margin: 0; font-size: 22px; font-weight: 800; line-height: 1.25">Not yet ready: 1 test pending</h2>
+<p style="margin: 0; font-size: 13px; line-height: 1.5; color: #DCE6DF">Reduction and data tests pass. Funding for Phase 2 is released once the independent audit sample is complete and confirms the figures.</p>
+<dl style="margin: 0; display: grid; grid-template-columns: 1fr auto; row-gap: 6px; font-size: 13px">
+<dt style="color: #B9C7BE">Phase 2 release</dt><dd class="s111">[RM — from cost model]</dd>
+<dt style="color: #B9C7BE">Schools unlocked</dt><dd class="s111">Rest of district</dd>
+</dl>
+<button disabled style="height: 48px; border-radius: 12px; border: 0; background: #34503F; color: #B9C7BE; font-size: 14px; font-weight: 700">Recommend funding release</button>
+<button style="height: 48px; border-radius: 12px; border: 0; background: #F2B37A; color: #15241D; font-size: 14px; font-weight: 800">Chase audit completion</button>
+<button style="height: 44px; border-radius: 12px; border: 1px solid #4E6A5A; background: transparent; color: #FFFFFF; font-size: 14px; font-weight: 700">Export evidence pack (PDF)</button>
+</section>
+</div>
+</main>
+</div></div>
+
+</body>
+</html>

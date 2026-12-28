@@ -1,0 +1,73 @@
+/* Prototype chrome and index page for the Sisa Kantin screens */
+html, body { margin: 0; }
+body { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; color: #15241D; }
+
+/* top bar on every screen */
+.pt-bar { position: sticky; top: 0; z-index: 50; display: flex; align-items: center; gap: 16px; flex-wrap: wrap;
+  padding: 10px 20px; background: rgba(255,255,255,0.94); backdrop-filter: blur(6px); border-bottom: 1px solid #DDE3DA;
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 14px; }
+.pt-home { font-weight: 800; color: #15241D; text-decoration: none; }
+.pt-home span { font-weight: 600; color: #4E5D55; margin-left: 4px; }
+.pt-title { flex: 1 1 200px; color: #4E5D55; font-weight: 600; }
+.pt-nav { display: flex; gap: 8px; }
+.pt-btn { display: inline-flex; align-items: center; min-height: 36px; padding: 0 12px; border-radius: 10px; border: 1px solid #C9D3C6;
+  background: #FFFFFF; color: #15241D; font-weight: 700; text-decoration: none; }
+.pt-btn:hover { background: #E3F0E8; color: #124A2F; }
+.pt-off { opacity: 0.4; }
+
+/* mobile screens sit in a phone frame on wide displays */
+.pt-mobile { background: #E4EAE1; }
+.pt-stage { display: flex; justify-content: center; padding: 32px 16px 48px; }
+.pt-phone { width: 390px; height: 844px; border-radius: 44px; overflow: hidden; background: #F4F6F2;
+  box-shadow: 0 0 0 10px #15241D, 0 24px 60px rgba(21,36,29,0.28); }
+@media (max-width: 480px) {
+  .pt-stage { padding: 0; }
+  .pt-phone { width: 100%; height: auto; min-height: 100vh; border-radius: 0; box-shadow: none; }
+  .pt-phone #dc-root > div { width: 100% !important; }
+}
+
+/* thumbnails on the index page */
+.pt-thumb .pt-bar { display: none; }
+.pt-thumb .pt-stage { padding: 0; }
+.pt-thumb .pt-phone { box-shadow: none; border-radius: 0; }
+.pt-thumb body { overflow: hidden; }
+
+/* index page */
+.ix { background: #F4F6F2; }
+.ix-wrap { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+.ix-hero { background: #15241D; color: #FFFFFF; padding: 64px 0 56px; }
+.ix-kicker { margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #F2B37A; }
+.ix-hero h1 { margin: 8px 0 12px; font-size: clamp(40px, 6vw, 64px); font-weight: 800; letter-spacing: -0.02em; }
+.ix-lede { margin: 0; max-width: 760px; font-size: 18px; line-height: 1.55; color: #DCE6DF; }
+.ix-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+.ix-cta { display: inline-flex; align-items: center; min-height: 48px; padding: 0 20px; border-radius: 12px; background: #F2B37A;
+  color: #15241D; font-weight: 800; text-decoration: none; }
+.ix-cta2 { background: transparent; color: #FFFFFF; border: 1px solid #4E6A5A; }
+.ix-cta:hover { filter: brightness(1.05); }
+.ix section { padding: 48px 0 8px; }
+.ix h2 { margin: 0 0 20px; font-size: 24px; font-weight: 800; }
+.ix h2 span { display: block; margin-top: 4px; font-size: 14px; font-weight: 600; color: #4E5D55; }
+.ix-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+.ix-grid-wide { grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); }
+.ix-card { display: flex; flex-direction: column; background: #FFFFFF; border: 1px solid #DDE3DA; border-radius: 16px; overflow: hidden;
+  color: #15241D; text-decoration: none; transition: transform 0.15s, box-shadow 0.15s; }
+.ix-card:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(21,36,29,0.12); }
+.ix-card:focus-visible { outline: 3px solid #1C6B45; outline-offset: 2px; }
+.ix-thumb { position: relative; height: 280px; overflow: hidden; background: #E4EAE1; border-bottom: 1px solid #DDE3DA; }
+.ix-thumb iframe { position: absolute; top: 0; left: 50%; border: 0; pointer-events: none; transform-origin: top center; transform: translateX(-50%) scale(0.33); }
+.ix-wide .ix-thumb { height: 220px; }
+.ix-wide .ix-thumb iframe { transform: translateX(-50%) scale(0.27); }
+.ix-text { padding: 14px 16px 18px; }
+.ix-num { font-size: 12px; font-weight: 800; color: #1C6B45; }
+.ix-text h3 { margin: 2px 0 6px; font-size: 17px; font-weight: 800; }
+.ix-text p { margin: 0; font-size: 13px; line-height: 1.5; color: #4E5D55; }
+.ix-text .ix-role { margin-bottom: 4px; font-weight: 700; color: #15241D; }
+.ix-foot { padding: 40px 0 56px; }
+.ix-foot p { margin: 0; max-width: 820px; font-size: 13px; line-height: 1.6; color: #4E5D55; }
+
+/* dashboards at phone width */
+@media (max-width: 700px) {
+  .pt-web #dc-root nav[aria-label="Dashboard"] { max-width: none !important; }
+  .pt-web #dc-root main { padding: 20px 16px 32px !important; }
+  .pt-web #dc-root div[style*="height: 18px"] span { font-size: 10px !important; }
+}

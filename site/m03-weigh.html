@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sisa Kantin — Timbang</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1C6B45}a:hover{color:#124A2F}
+input,button{font-family:inherit;cursor:pointer}
+</style>
+<link rel="stylesheet" href="/prototype.css">
+<script>if (/[?&]thumb=1/.test(location.search)) document.documentElement.classList.add('pt-thumb');</script>
+</head>
+<body class="pt-mobile">
+<header class="pt-bar" aria-label="Prototype navigation">
+<a href="/" class="pt-home">Sisa Kantin <span>prototype</span></a>
+<span class="pt-title">03 · Weigh entry</span>
+<nav class="pt-nav"><a href="/m02-today" class="pt-btn">← Prev</a><a href="/m04-plate-station" class="pt-btn">Next →</a></nav>
+</header>
+<main class="pt-stage"><div class="pt-phone"><div id="dc-root"><div style="width: 390px; height: 844px; box-sizing: border-box; background: #F4F6F2; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; color: #15241D; display: flex; flex-direction: column; gap: 14px; padding: 20px 20px 24px; overflow: hidden">
+<div class="s59">
+<a href="/m02-today" aria-label="Kembali" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; border-radius: 12px; background: #FFFFFF; border: 1px solid #DDE3DA; color: #15241D">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg>
+</a>
+<div>
+<h1 class="s103">Timbang sisa</h1>
+<p class="s13">Weigh entry · Rehat 1</p>
+</div>
+</div>
+<div class="s53">
+<span class="s51">Peringkat · Stage</span>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; background: #E6EBE3; padding: 4px; border-radius: 14px">
+
+<button data-dc-on="click:0" aria-pressed="true" style="min-height: 48px; border-radius: 10px; font-size: 14px; font-weight: 700; color: #15241D; border: 0; background: #FFFFFF; box-shadow: 0 1px 3px rgba(21,36,29,0.18);">Dapur</button>
+
+<button data-dc-on="click:1" aria-pressed="false" class="s54">Hidangan</button>
+
+<button data-dc-on="click:2" aria-pressed="false" class="s54">Pinggan</button>
+
+</div>
+</div>
+<div class="s53">
+<span class="s51">Jenis · Type</span>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px">
+
+<button data-dc-on="click:3" aria-pressed="true" style="min-height: 56px; padding: 8px 12px; text-align: left; border-radius: 12px; font-size: 14px; font-weight: 700; color: #15241D; border: 2px solid #1C6B45; background: #E3F0E8;">Boleh dimakan<span class="s94">Edible</span></button>
+
+<button data-dc-on="click:4" aria-pressed="false" style="min-height: 56px; padding: 8px 12px; text-align: left; border-radius: 12px; font-size: 14px; font-weight: 700; color: #15241D; border: 1px solid #C9D3C6; background: #FFFFFF;">Tidak boleh dimakan<span class="s94">Inedible: tulang, kulit</span></button>
+
+</div>
+</div>
+<section style="background: #FFFFFF; border: 1px solid #DDE3DA; border-radius: 18px; padding: 18px; display: flex; flex-direction: column; align-items: center; gap: 6px">
+<div style="display: flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600; color: #1C6B45">
+<span style="width: 8px; height: 8px; border-radius: 50%; background: #1C6B45"></span>Penimbang disambung · Scale connected
+</div>
+<div style="display: flex; align-items: baseline; gap: 6px">
+<span style="font-size: 64px; font-weight: 800; letter-spacing: -0.03em; line-height: 1">3.12</span>
+<span style="font-size: 24px; font-weight: 700; color: #4E5D55">kg</span>
+</div>
+<p class="s95">Berat tong 0.45 kg telah ditolak · Bin tare deducted</p>
+<p style="margin: 0; font-size: 12px; font-weight: 700; color: #15241D">Bacaan stabil ✓</p>
+</section>
+<div class="s53">
+<span class="s51">Hidangan (pilihan) · Dish</span>
+<div style="display: flex; flex-wrap: wrap; gap: 6px">
+<button style="min-height: 40px; padding: 0 14px; border-radius: 999px; border: 2px solid #1C6B45; background: #E3F0E8; font-size: 13px; font-weight: 700; color: #15241D">Nasi lemak</button>
+<button class="s21">Mee goreng</button>
+<button class="s21">Sayur campur</button>
+<button class="s21">Bubur kacang</button>
+<button class="s21">Campuran</button>
+</div>
+</div>
+<div style="margin-top: auto; display: flex; flex-direction: column; gap: 10px">
+<button style="height: 44px; border: 0; background: transparent; font-size: 14px; font-weight: 600; color: #1C6B45; text-decoration: underline">Tiada penimbang? Masukkan secara manual</button>
+<a href="/m02-today" class="s42">Simpan timbangan · Save</a>
+</div>
+</div></div></div></main>
+<script type="text/x-dc-template" id="dc-tpl"><div style="width: 390px; height: 844px; box-sizing: border-box; background: #F4F6F2; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; color: #15241D; display: flex; flex-direction: column; gap: 14px; padding: 20px 20px 24px; overflow: hidden">
+<div style="display: flex; align-items: center; gap: 8px">
+<a href="/m02-today" aria-label="Kembali" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; border-radius: 12px; background: #FFFFFF; border: 1px solid #DDE3DA; color: #15241D">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg>
+</a>
+<div>
+<h1 style="margin: 0; font-size: 22px; font-weight: 800">Timbang sisa</h1>
+<p style="margin: 0; font-size: 12px; color: #4E5D55">Weigh entry · Rehat 1</p>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 13px; font-weight: 600; color: #4E5D55">Peringkat · Stage</span>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; background: #E6EBE3; padding: 4px; border-radius: 14px">
+<sc-for list="{{ stages }}" as="s" hint-placeholder-count="3">
+<button onClick="{{ s.pick }}" aria-pressed="{{ s.pressed }}" style="{{ s.style }}">{{ s.label }}</button>
+</sc-for>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 13px; font-weight: 600; color: #4E5D55">Jenis · Type</span>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px">
+<sc-for list="{{ kinds }}" as="k" hint-placeholder-count="2">
+<button onClick="{{ k.pick }}" aria-pressed="{{ k.pressed }}" style="{{ k.style }}">{{ k.label }}<span style="display: block; font-size: 11px; font-weight: 500; color: #4E5D55">{{ k.sub }}</span></button>
+</sc-for>
+</div>
+</div>
+<section style="background: #FFFFFF; border: 1px solid #DDE3DA; border-radius: 18px; padding: 18px; display: flex; flex-direction: column; align-items: center; gap: 6px">
+<div style="display: flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600; color: #1C6B45">
+<span style="width: 8px; height: 8px; border-radius: 50%; background: #1C6B45"></span>Penimbang disambung · Scale connected
+</div>
+<div style="display: flex; align-items: baseline; gap: 6px">
+<span style="font-size: 64px; font-weight: 800; letter-spacing: -0.03em; line-height: 1">3.12</span>
+<span style="font-size: 24px; font-weight: 700; color: #4E5D55">kg</span>
+</div>
+<p style="margin: 0; font-size: 12px; color: #4E5D55; text-align: center">Berat tong 0.45 kg telah ditolak · Bin tare deducted</p>
+<p style="margin: 0; font-size: 12px; font-weight: 700; color: #15241D">Bacaan stabil ✓</p>
+</section>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 13px; font-weight: 600; color: #4E5D55">Hidangan (pilihan) · Dish</span>
+<div style="display: flex; flex-wrap: wrap; gap: 6px">
+<button style="min-height: 40px; padding: 0 14px; border-radius: 999px; border: 2px solid #1C6B45; background: #E3F0E8; font-size: 13px; font-weight: 700; color: #15241D">Nasi lemak</button>
+<button style="min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1px solid #C9D3C6; background: #FFFFFF; font-size: 13px; font-weight: 600; color: #15241D">Mee goreng</button>
+<button style="min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1px solid #C9D3C6; background: #FFFFFF; font-size: 13px; font-weight: 600; color: #15241D">Sayur campur</button>
+<button style="min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1px solid #C9D3C6; background: #FFFFFF; font-size: 13px; font-weight: 600; color: #15241D">Bubur kacang</button>
+<button style="min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1px solid #C9D3C6; background: #FFFFFF; font-size: 13px; font-weight: 600; color: #15241D">Campuran</button>
+</div>
+</div>
+<div style="margin-top: auto; display: flex; flex-direction: column; gap: 10px">
+<button style="height: 44px; border: 0; background: transparent; font-size: 14px; font-weight: 600; color: #1C6B45; text-decoration: underline">Tiada penimbang? Masukkan secara manual</button>
+<a href="/m02-today" style="display: flex; align-items: center; justify-content: center; height: 56px; border-radius: 14px; background: #1C6B45; color: #FFFFFF; font-size: 17px; font-weight: 700; text-decoration: none">Simpan timbangan · Save</a>
+</div>
+</div></script>
+<script src="/dc-lite.js"></script>
+<script>
+var DCLogic = DCLite.DCLogic;
+class Component extends DCLogic {
+constructor(props) { super(props); this.state = { stage: 'dapur', kind: 'edible' }; }
+renderVals() {
+const base = 'min-height: 48px; border-radius: 10px; font-size: 14px; font-weight: 700; color: #15241D; ';
+const stages = [
+{ id: 'dapur', label: 'Dapur' },
+{ id: 'hidangan', label: 'Hidangan' },
+{ id: 'pinggan', label: 'Pinggan' }
+].map((s) => {
+const on = this.state.stage === s.id;
+return { ...s, pressed: on ? 'true' : 'false', pick: () => this.setState({ stage: s.id }),
+style: base + (on ? 'border: 0; background: #FFFFFF; box-shadow: 0 1px 3px rgba(21,36,29,0.18);' : 'border: 0; background: transparent; color: #4E5D55;') };
+});
+const kinds = [
+{ id: 'edible', label: 'Boleh dimakan', sub: 'Edible' },
+{ id: 'inedible', label: 'Tidak boleh dimakan', sub: 'Inedible: tulang, kulit' }
+].map((k) => {
+const on = this.state.kind === k.id;
+return { ...k, pressed: on ? 'true' : 'false', pick: () => this.setState({ kind: k.id }),
+style: 'min-height: 56px; padding: 8px 12px; text-align: left; border-radius: 12px; font-size: 14px; font-weight: 700; color: #15241D; ' + (on ? 'border: 2px solid #1C6B45; background: #E3F0E8;' : 'border: 1px solid #C9D3C6; background: #FFFFFF;') };
+});
+return { stages, kinds };
+}
+}
+DCLite.mount(document.getElementById('dc-root'), document.getElementById('dc-tpl').textContent, Component);
+</script>
+</body>
+</html>

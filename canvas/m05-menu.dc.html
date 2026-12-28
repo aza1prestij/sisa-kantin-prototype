@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<title>Sisa Kantin — Menu hari ini</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1C6B45}a:hover{color:#124A2F}
+button{font-family:inherit;cursor:pointer}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #F4F6F2; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; color: #15241D; display: flex; flex-direction: column; overflow: hidden">
+  <div style="flex: 1; display: flex; flex-direction: column; gap: 12px; padding: 24px 20px 16px">
+    <div>
+      <p style="margin: 0; font-size: 13px; color: #4E5D55; font-weight: 600">Khamis, 14 Jan 2027</p>
+      <h1 style="margin: 2px 0 0; font-size: 24px; font-weight: 800">Menu hari ini</h1>
+    </div>
+    <div style="display: flex; gap: 6px; align-items: center; font-size: 12px; color: #4E5D55">
+      <span style="background: #E3F0E8; color: #124A2F; font-weight: 700; border-radius: 999px; padding: 5px 10px">Porsi sekolah rendah</span>
+      <span>Primary portion standard</span>
+    </div>
+    <section style="background: #FBEBDD; border-radius: 14px; padding: 12px 14px; display: flex; gap: 10px">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#7A3606" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="M12 3l9 16H3z"></path><path d="M12 10v4M12 17v.5"></path></svg>
+      <div>
+        <p style="margin: 0; font-size: 14px; font-weight: 700; color: #7A3606">Sayur campur paling kurang dimakan</p>
+        <p style="margin: 2px 0 0; font-size: 12px; line-height: 1.45; color: #5E2A05">41% porsi dibuang minggu lalu. Cuba resepi atau saiz porsi baharu.</p>
+      </div>
+    </section>
+    <section style="background: #FFFFFF; border: 1px solid #DDE3DA; border-radius: 16px; padding: 4px 16px">
+      <div style="display: flex; align-items: center; gap: 12px; min-height: 64px; border-bottom: 1px solid #EEF1EC">
+        <div style="flex: 1"><p style="margin: 0; font-size: 15px; font-weight: 700">Nasi lemak</p><p style="margin: 0; font-size: 12px; color: #4E5D55">150 g / porsi · 60 porsi</p></div>
+        <span style="font-size: 12px; font-weight: 700; color: #124A2F; background: #E3F0E8; border-radius: 8px; padding: 4px 8px">Ditag</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 12px; min-height: 64px; border-bottom: 1px solid #EEF1EC">
+        <div style="flex: 1"><p style="margin: 0; font-size: 15px; font-weight: 700">Mee goreng</p><p style="margin: 0; font-size: 12px; color: #4E5D55">130 g / porsi · 45 porsi</p></div>
+        <span style="font-size: 12px; font-weight: 700; color: #124A2F; background: #E3F0E8; border-radius: 8px; padding: 4px 8px">Ditag</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 12px; min-height: 64px; border-bottom: 1px solid #EEF1EC">
+        <div style="flex: 1"><p style="margin: 0; font-size: 15px; font-weight: 700">Sayur campur</p><p style="margin: 0; font-size: 12px; color: #4E5D55">60 g / porsi · 40 porsi</p></div>
+        <span style="font-size: 12px; font-weight: 700; color: #7A3606; background: #FBEBDD; border-radius: 8px; padding: 4px 8px">Dipantau</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 12px; min-height: 64px; border-bottom: 1px solid #EEF1EC">
+        <div style="flex: 1"><p style="margin: 0; font-size: 15px; font-weight: 700">Bubur kacang hijau</p><p style="margin: 0; font-size: 12px; color: #4E5D55">120 g / porsi · 30 porsi</p></div>
+        <span style="font-size: 12px; font-weight: 700; color: #124A2F; background: #E3F0E8; border-radius: 8px; padding: 4px 8px">Ditag</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 12px; min-height: 64px">
+        <div style="flex: 1"><p style="margin: 0; font-size: 15px; font-weight: 700">Tembikai</p><p style="margin: 0; font-size: 12px; color: #4E5D55">1 hiris · 50 porsi</p></div>
+        <span style="font-size: 12px; font-weight: 700; color: #124A2F; background: #E3F0E8; border-radius: 8px; padding: 4px 8px">Ditag</span>
+      </div>
+    </section>
+    <button style="height: 50px; border-radius: 14px; border: 1.5px dashed #8FA597; background: transparent; font-size: 15px; font-weight: 700; color: #1C6B45">+ Tambah hidangan · Add dish</button>
+  </div>
+  <nav aria-label="Navigasi utama" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); background: #FFFFFF; border-top: 1px solid #DDE3DA; height: 68px">
+    <a href="m02-today.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 12px; font-weight: 600; color: #4E5D55; text-decoration: none">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 10l8-6 8 6v10H4z"></path></svg>Hari ini</a>
+    <a href="m03-weigh.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 12px; font-weight: 600; color: #4E5D55; text-decoration: none">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16"></path><path d="M5 8h14l-2 8H7z"></path></svg>Timbang</a>
+    <a href="m05-menu.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 12px; font-weight: 700; color: #1C6B45; text-decoration: none">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 4h12v16H6z"></path><path d="M9 9h6M9 13h6"></path></svg>Menu</a>
+    <a href="m06-review.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 12px; font-weight: 600; color: #4E5D55; text-decoration: none">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5l2-2v6h-6l2-2a5 5 0 1 0 1 6"></path></svg>Semak</a>
+  </nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

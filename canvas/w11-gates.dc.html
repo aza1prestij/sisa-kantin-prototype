@@ -1,8 +1,8 @@
 <!doctype html>
-<html lang="en">
+<html lang="ms">
 <head>
 <meta charset="utf-8">
-<title>Sisa Kantin — Gate evaluator</title>
+<title>Sisa Kantin — Penilaian ambang</title>
 <script src="./support.js"></script>
 </head>
 <body>
@@ -17,33 +17,33 @@ th{text-align:left;font-weight:600}
 </style>
 </helmet>
 <div style="min-height: 960px; box-sizing: border-box; background: #F4F6F2; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; color: #15241D; display: flex; flex-wrap: wrap">
-  <nav aria-label="Dashboard" style="flex: 1 1 220px; max-width: 260px; box-sizing: border-box; background: #15241D; color: #FFFFFF; padding: 24px 16px; display: flex; flex-direction: column; gap: 20px">
+  <nav aria-label="Papan pemuka" style="flex: 1 1 220px; max-width: 260px; box-sizing: border-box; background: #15241D; color: #FFFFFF; padding: 24px 16px; display: flex; flex-direction: column; gap: 20px">
     <div style="display: flex; align-items: center; gap: 10px; padding: 0 8px">
       <span style="width: 32px; height: 32px; border-radius: 9px; background: #1C6B45; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16"></path><path d="M5 8h14l-2 8H7z"></path></svg></span>
       <span style="font-size: 17px; font-weight: 800">Sisa Kantin</span>
     </div>
     <div style="display: flex; flex-direction: column; gap: 2px">
-      <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.08em; color: #9FB3A6; padding: 0 8px 6px">SCHOOL</span>
-      <a href="w07-school-overview.dc.html" style="padding: 10px 8px; border-radius: 8px; color: #DCE6DF; font-size: 14px; font-weight: 500; text-decoration: none">Overview</a>
-      <a href="w08-dishes.dc.html" style="padding: 10px 8px; border-radius: 8px; color: #DCE6DF; font-size: 14px; font-weight: 500; text-decoration: none">Dishes &amp; headcount</a>
-      <a href="w09-completeness.dc.html" style="padding: 10px 8px; border-radius: 8px; color: #DCE6DF; font-size: 14px; font-weight: 500; text-decoration: none">Data completeness</a>
-      <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.08em; color: #9FB3A6; padding: 14px 8px 6px">DISTRICT · STATE</span>
-      <a href="w10-district.dc.html" style="padding: 10px 8px; border-radius: 8px; color: #DCE6DF; font-size: 14px; font-weight: 500; text-decoration: none">Cohort progress</a>
-      <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.08em; color: #9FB3A6; padding: 14px 8px 6px">NATIONAL · KPM</span>
-      <a href="w11-gates.dc.html" aria-current="page" style="padding: 10px 8px; border-radius: 8px; background: #22362B; color: #FFFFFF; font-size: 14px; font-weight: 700; text-decoration: none">Gate evaluator</a>
-      <a href="w12-sdg-export.dc.html" style="padding: 10px 8px; border-radius: 8px; color: #DCE6DF; font-size: 14px; font-weight: 500; text-decoration: none">SDG 12.3.1(b) export</a>
+      <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.08em; color: #9FB3A6; padding: 0 8px 6px">SEKOLAH</span>
+      <a href="w07-school-overview.dc.html" style="padding: 10px 8px; border-radius: 8px; color: #DCE6DF; font-size: 14px; font-weight: 500; text-decoration: none">Ringkasan sekolah</a>
+      <a href="w08-dishes.dc.html" style="padding: 10px 8px; border-radius: 8px; color: #DCE6DF; font-size: 14px; font-weight: 500; text-decoration: none">Menu &amp; bilangan murid</a>
+      <a href="w09-completeness.dc.html" style="padding: 10px 8px; border-radius: 8px; color: #DCE6DF; font-size: 14px; font-weight: 500; text-decoration: none">Kelengkapan data</a>
+      <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.08em; color: #9FB3A6; padding: 14px 8px 6px">DAERAH · NEGERI</span>
+      <a href="w10-district.dc.html" style="padding: 10px 8px; border-radius: 8px; color: #DCE6DF; font-size: 14px; font-weight: 500; text-decoration: none">Kemajuan kohort</a>
+      <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.08em; color: #9FB3A6; padding: 14px 8px 6px">KEBANGSAAN · KPM</span>
+      <a href="w11-gates.dc.html" aria-current="page" style="padding: 10px 8px; border-radius: 8px; background: #22362B; color: #FFFFFF; font-size: 14px; font-weight: 700; text-decoration: none">Penilaian ambang</a>
+      <a href="w12-sdg-export.dc.html" style="padding: 10px 8px; border-radius: 8px; color: #DCE6DF; font-size: 14px; font-weight: 500; text-decoration: none">Eksport SDG 12.3.1(b)</a>
     </div>
   </nav>
   <main style="flex: 999 1 560px; min-width: 0; box-sizing: border-box; padding: 28px 32px 40px; display: flex; flex-direction: column; gap: 20px">
     <header style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 12px">
       <div>
-        <p style="margin: 0; font-size: 13px; font-weight: 600; color: #4E5D55">KPM · Programme Jan 2027 – Jun 2031</p>
-        <h1 style="margin: 4px 0 0; font-size: 28px; font-weight: 800; letter-spacing: -0.01em">Gate evaluator</h1>
+        <p style="margin: 0; font-size: 13px; font-weight: 600; color: #4E5D55">KPM · Program Jan 2027 – Jun 2031</p>
+        <h1 style="margin: 4px 0 0; font-size: 28px; font-weight: 800; letter-spacing: -0.01em">Penilaian ambang<span style="display: block; margin-top: 2px; font-size: 13px; font-weight: 600; letter-spacing: 0; color: #4E5D55">Gate evaluator</span></h1>
       </div>
-      <span style="font-size: 12px; font-weight: 700; color: #7A3606; background: #FBEBDD; border-radius: 999px; padding: 6px 10px">Sample data · strawman phases</span>
+      <span style="font-size: 12px; font-weight: 700; color: #7A3606; background: #FBEBDD; border-radius: 999px; padding: 6px 10px">Data contoh · fasa draf</span>
     </header>
     <section style="background: #FFFFFF; border: 1px solid #DDE3DA; border-radius: 14px; padding: 18px 20px; display: flex; flex-direction: column; gap: 14px">
-      <h2 style="margin: 0; font-size: 16px; font-weight: 700">Phases</h2>
+      <h2 style="margin: 0; font-size: 16px; font-weight: 700">Fasa <span style="font-size: 12px; font-weight: 500; color: #4E5D55">· Phases</span></h2>
       <ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 8px">
         <sc-for list="{{ phases }}" as="p" hint-placeholder-count="6">
           <li style="{{ p.style }}">
@@ -58,8 +58,8 @@ th{text-align:left;font-weight:600}
     <div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-start">
       <section style="flex: 3 1 480px; min-width: 0; background: #FFFFFF; border: 1px solid #DDE3DA; border-radius: 14px; padding: 18px 20px; display: flex; flex-direction: column; gap: 4px">
         <div style="margin-bottom: 8px">
-          <h2 style="margin: 0; font-size: 16px; font-weight: 700">Phase 1 gate test · PPD Pilot cohort (12 schools)</h2>
-          <p style="margin: 2px 0 0; font-size: 12px; color: #4E5D55">Test window: weeks 9–12 of Term 1, 2027 · measured against each school's own 4-week baseline</p>
+          <h2 style="margin: 0; font-size: 16px; font-weight: 700">Ujian ambang Fasa 1 · Kohort PPD Pilot (12 sekolah)</h2>
+          <p style="margin: 2px 0 0; font-size: 12px; color: #4E5D55">Tempoh ujian: minggu 9–12, Penggal 1, 2027 · diukur berbanding garis dasar 4 minggu bagi setiap sekolah</p>
         </div>
         <sc-for list="{{ tests }}" as="t" hint-placeholder-count="4">
           <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 14px 0; border-top: 1px solid #EEF1EC">
@@ -73,16 +73,16 @@ th{text-align:left;font-weight:600}
         </sc-for>
       </section>
       <section style="flex: 2 1 300px; min-width: 0; background: #15241D; color: #FFFFFF; border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 14px">
-        <p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; color: #F2B37A">DECISION</p>
-        <h2 style="margin: 0; font-size: 22px; font-weight: 800; line-height: 1.25">Not yet ready: 1 test pending</h2>
-        <p style="margin: 0; font-size: 13px; line-height: 1.5; color: #DCE6DF">Reduction and data tests pass. Funding for Phase 2 is released once the independent audit sample is complete and confirms the figures.</p>
+        <p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; color: #F2B37A">KEPUTUSAN</p>
+        <h2 style="margin: 0; font-size: 22px; font-weight: 800; line-height: 1.25">Belum sedia: 1 ujian belum selesai</h2>
+        <p style="margin: 0; font-size: 13px; line-height: 1.5; color: #DCE6DF">Ujian pengurangan dan data telah lulus. Peruntukan Fasa 2 akan dikeluarkan setelah sampel audit bebas selesai dan mengesahkan angka.</p>
         <dl style="margin: 0; display: grid; grid-template-columns: 1fr auto; row-gap: 6px; font-size: 13px">
-          <dt style="color: #B9C7BE">Phase 2 release</dt><dd style="margin: 0; font-weight: 700">[RM — from cost model]</dd>
-          <dt style="color: #B9C7BE">Schools unlocked</dt><dd style="margin: 0; font-weight: 700">Rest of district</dd>
+          <dt style="color: #B9C7BE">Peruntukan Fasa 2</dt><dd style="margin: 0; font-weight: 700">[RM — daripada model kos]</dd>
+          <dt style="color: #B9C7BE">Sekolah fasa seterusnya</dt><dd style="margin: 0; font-weight: 700">Baki sekolah di daerah</dd>
         </dl>
-        <button disabled style="height: 48px; border-radius: 12px; border: 0; background: #34503F; color: #B9C7BE; font-size: 14px; font-weight: 700">Recommend funding release</button>
-        <button style="height: 48px; border-radius: 12px; border: 0; background: #F2B37A; color: #15241D; font-size: 14px; font-weight: 800">Chase audit completion</button>
-        <button style="height: 44px; border-radius: 12px; border: 1px solid #4E6A5A; background: transparent; color: #FFFFFF; font-size: 14px; font-weight: 700">Export evidence pack (PDF)</button>
+        <button disabled style="height: 48px; border-radius: 12px; border: 0; background: #34503F; color: #B9C7BE; font-size: 14px; font-weight: 700">Syorkan pengeluaran peruntukan</button>
+        <button style="height: 48px; border-radius: 12px; border: 0; background: #F2B37A; color: #15241D; font-size: 14px; font-weight: 800">Susuli penyelesaian audit</button>
+        <button style="height: 44px; border-radius: 12px; border: 1px solid #4E6A5A; background: transparent; color: #FFFFFF; font-size: 14px; font-weight: 700">Eksport dokumen bukti (PDF)</button>
       </section>
     </div>
   </main>
@@ -98,21 +98,21 @@ class Component extends DCLogic {
       locked: card + 'background: #F4F6F2; color: #4E5D55; border: 1px dashed #C9D3C6;'
     };
     const phases = [
-      ['P1', 'District pilot', 'Jan–Jun 2027', '12 schools', 'test', 'Gate test'],
-      ['P2', 'District scale-up', 'Jul 2027–Jun 2028', 'TBD', 'locked', 'Locked'],
-      ['P3', 'State cohorts', 'Jul 2028–Jun 2029', 'TBD', 'locked', 'Locked'],
-      ['P4', 'Multi-state', 'Jul 2029–Jun 2030', 'TBD', 'locked', 'Locked'],
-      ['P5', 'National wave 1', 'Jul–Dec 2030', 'TBD', 'locked', 'Locked'],
-      ['P6', 'Steady state', 'Jan–Jun 2031', '~10,000', 'locked', 'Locked']
+      ['P1', 'Perintis daerah', 'Jan–Jun 2027', '12 sekolah', 'test', 'Ujian ambang'],
+      ['P2', 'Perluasan daerah', 'Jul 2027–Jun 2028', 'Belum ditetapkan', 'locked', 'Dikunci'],
+      ['P3', 'Kohort negeri', 'Jul 2028–Jun 2029', 'Belum ditetapkan', 'locked', 'Dikunci'],
+      ['P4', 'Pelbagai negeri', 'Jul 2029–Jun 2030', 'Belum ditetapkan', 'locked', 'Dikunci'],
+      ['P5', 'Gelombang kebangsaan 1', 'Jul–Dis 2030', 'Belum ditetapkan', 'locked', 'Dikunci'],
+      ['P6', 'Operasi tetap', 'Jan–Jun 2031', '~10,000', 'locked', 'Dikunci']
     ].map(([id, name, window, schools, k, state]) => ({ id, name, window, schools, state, style: look[k] }));
     const b = 'flex: none; width: 72px; text-align: center; font-size: 12px; font-weight: 800; border-radius: 8px; padding: 6px 0; ';
     const pass = b + 'background: #1C6B45; color: #FFFFFF;';
     const pend = b + 'background: #FBEBDD; color: #7A3606;';
     const tests = [
-      { name: 'Cohort median reduction', rule: 'Median school at or above the 15% gate', value: '16.4%', result: 'PASS', badge: pass },
-      { name: 'Data completeness', rule: 'At least 80% of schools with 80%+ complete data', value: '11 / 12', result: 'PASS', badge: pass },
-      { name: 'Baseline validity', rule: 'Every school has a 4-week pre-intervention baseline', value: '12 / 12', result: 'PASS', badge: pass },
-      { name: 'Independent audit sample', rule: '3 schools re-weighed by an external assessor', value: '2 / 3', result: 'PENDING', badge: pend }
+      { name: 'Median pengurangan kohort', rule: 'Sekolah median mencapai sekurang-kurangnya ambang 15%', value: '16.4%', result: 'LULUS', badge: pass },
+      { name: 'Kelengkapan data', rule: 'Sekurang-kurangnya 80% sekolah mempunyai data yang 80% lengkap atau lebih', value: '11 / 12', result: 'LULUS', badge: pass },
+      { name: 'Kesahan garis dasar', rule: 'Setiap sekolah mempunyai garis dasar 4 minggu sebelum intervensi', value: '12 / 12', result: 'LULUS', badge: pass },
+      { name: 'Sampel audit bebas', rule: '3 sekolah ditimbang semula oleh penilai luar', value: '2 / 3', result: 'BELUM', badge: pend }
     ];
     return { phases, tests };
   }

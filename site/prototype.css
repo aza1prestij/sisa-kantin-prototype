@@ -39,6 +39,7 @@ body { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; color: #15241D; 
 .ix-kicker { margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #F2B37A; }
 .ix-hero h1 { margin: 8px 0 12px; font-size: clamp(40px, 6vw, 64px); font-weight: 800; letter-spacing: -0.02em; }
 .ix-lede { margin: 0; max-width: 760px; font-size: 18px; line-height: 1.55; color: #DCE6DF; }
+.ix-en { margin: 10px 0 0; font-size: 14px; color: #B9C7BE; }
 .ix-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
 .ix-cta { display: inline-flex; align-items: center; min-height: 48px; padding: 0 20px; border-radius: 12px; background: #F2B37A;
   color: #15241D; font-weight: 800; text-decoration: none; }
@@ -67,7 +68,7 @@ body { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; color: #15241D; 
 
 /* dashboards at phone width */
 @media (max-width: 700px) {
-  .pt-web #dc-root nav[aria-label="Dashboard"] { max-width: none !important; }
+  .pt-web #dc-root nav[aria-label="Papan pemuka"] { max-width: none !important; }
   .pt-web #dc-root main { padding: 20px 16px 32px !important; }
   .pt-web #dc-root div[style*="height: 18px"] span { font-size: 10px !important; }
 }
@@ -97,92 +98,94 @@ body { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; color: #15241D; 
 .s20{margin: 0; font-size: 14px; font-weight: 700}
 .s21{min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1px solid #C9D3C6; background: #FFFFFF; font-size: 13px; font-weight: 600; color: #15241D}
 .s22{width: 390px; height: 844px; box-sizing: border-box; background: #F4F6F2; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; color: #15241D; display: flex; flex-direction: column; overflow: hidden}
-.s23{display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 12px}
-.s24{font-size: 11px; font-weight: 700; letter-spacing: 0.08em; color: #9FB3A6; padding: 0 8px 6px}
-.s25{margin: 0; font-size: 16px; font-weight: 700}
-.s26{display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 12px; font-weight: 700; color: #1C6B45; text-decoration: none}
-.s27{font-size: 11px; text-align: center; width: 44px}
-.s28{display: flex; align-items: center; justify-content: space-between; min-height: 46px; border: 1px solid #C9D3C6; background: #FFFFFF; border-radius: 12px; padding: 0 14px; font-size: 15px; font-weight: 600; color: #15241D; text-align: left}
-.s29{flex: none; width: 72px; text-align: center; font-size: 12px; font-weight: 800; border-radius: 8px; padding: 6px 0; background: #1C6B45; color: #FFFFFF;}
-.s30{margin: 4px 0 0; font-size: 28px; font-weight: 800; letter-spacing: -0.01em}
-.s31{margin: 6px 0 0; font-size: 30px; font-weight: 800}
-.s32{display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 14px 0; border-top: 1px solid #EEF1EC}
-.s33{font-size: 12px; font-weight: 700; color: #124A2F; background: #E3F0E8; border-radius: 8px; padding: 4px 8px}
-.s34{width: 14px; height: 14px; border-radius: 50%; margin-top: 3px; box-sizing: border-box; background: #1C6B45;}
-.s35{display: flex; flex-direction: column; gap: 2px}
-.s36{background: #FFFFFF; border: 1px solid #DDE3DA; border-radius: 14px; padding: 18px 20px; display: flex; flex-direction: column; gap: 12px}
-.s37{flex: 1; height: 10px; border-radius: 999px; background: #EEF1EC; overflow: hidden}
-.s38{display: flex; align-items: center; gap: 12px; min-height: 48px; border-bottom: 1px solid #EEF1EC}
-.s39{display: flex; align-items: center; gap: 12px; min-height: 64px; border-bottom: 1px solid #EEF1EC}
-.s40{display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); background: #FFFFFF; border-top: 1px solid #DDE3DA; height: 68px}
-.s41{width: 36px; height: 24px; border-radius: 6px; border: 2px dashed #B4500B; background: #FFFFFF;}
-.s42{display: flex; align-items: center; justify-content: center; height: 56px; border-radius: 14px; background: #1C6B45; color: #FFFFFF; font-size: 17px; font-weight: 700; text-decoration: none}
-.s43{display: flex; align-items: center; gap: 10px; padding: 0 8px}
-.s44{margin: 0; font-size: 13px; font-weight: 600; color: #4E5D55}
-.s45{flex: 1; border-radius: 3px 3px 0 0; background: #1C6B45; height: 81%;}
-.s46{padding: 0 10px 0 0; font-weight: 600; white-space: nowrap}
-.s47{display: flex; flex-direction: column; align-items: center}
-.s48{width: 100%; box-sizing: border-box; height: 40px; border: 1px solid #C9D3C6; border-radius: 10px; padding: 0 10px; font-size: 18px; font-weight: 700; color: #15241D}
-.s49{font-size: 12px; font-weight: 700; color: #7A3606; background: #FBEBDD; border-radius: 8px; padding: 4px 8px}
-.s50{height: 40px; padding: 0 14px; border-radius: 10px; border: 1px solid #C9D3C6; background: #FFFFFF; font-size: 13px; font-weight: 700; color: #15241D}
-.s51{font-size: 13px; font-weight: 600; color: #4E5D55}
-.s52{display: flex; gap: 12px; align-items: flex-start}
-.s53{display: flex; flex-direction: column; gap: 6px}
-.s54{min-height: 48px; border-radius: 10px; font-size: 14px; font-weight: 700; color: #15241D; border: 0; background: transparent; color: #4E5D55;}
-.s55{flex: 1; border-radius: 3px 3px 0 0; background: #1C6B45; height: 82%;}
-.s56{background: #FFFFFF; border: 1px solid #DDE3DA; border-radius: 16px; padding: 14px 16px; display: flex; flex-direction: column; gap: 10px}
-.s57{background: #FFFFFF; border: 1px solid #DDE3DA; border-radius: 14px; padding: 18px 20px; display: flex; flex-direction: column; gap: 14px}
-.s58{width: 14px; height: 14px; border-radius: 50%; margin-top: 3px; box-sizing: border-box; background: #FFFFFF; border: 2px solid #1C6B45;}
-.s59{display: flex; align-items: center; gap: 8px}
-.s60{display: inline-block; font-size: 12px; font-weight: 700; border-radius: 8px; padding: 4px 8px; background: #1C6B45; color: #FFFFFF;}
-.s61{height: 40px; border: 1px solid #C9D3C6; border-radius: 10px; padding: 0 10px; font-size: 14px; background: #FFFFFF; color: #15241D}
-.s62{flex: 1; display: flex; flex-direction: column; gap: 12px; padding: 24px 20px 16px}
-.s63{background: #FFFFFF; color: #15241D; border-radius: 18px; padding: 14px; display: flex; flex-direction: column; gap: 6px}
-.s64{width: 34px; text-align: right; font-weight: 700}
-.s65{margin: 0; font-weight: 700; text-align: right}
-.s66{width: 2px; height: 26px; background: #C9D3C6}
-.s67{margin: 0; font-size: 15px; font-weight: 700}
-.s68{display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 12px 0; border-top: 1px solid #EEF1EC}
-.s69{flex: 1; border-radius: 3px 3px 0 0; background: #9FB3A6; height: 94%;}
-.s70{font-size: 17px; font-weight: 800}
-.s71{margin: 6px 0 0; font-size: 30px; font-weight: 800; color: #1C6B45}
-.s72{display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-start}
-.s73{font-size: 12px; font-weight: 700}
-.s74{font-size: 14px; font-weight: 800}
-.s75{position: absolute; left: 50%; transform: translateX(-50%); font-weight: 700; color: #15241D}
-.s76{margin: 0; font-size: 13px; color: #4E5D55; font-weight: 600}
-.s77{padding: 12px 6px; font-weight: 700}
-.s78{padding: 10px 6px; font-weight: 800}
-.s79{display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px}
-.s80{width: 10px; height: 10px; border-radius: 3px; background: #1C6B45; flex: none}
-.s81{width: 10px; height: 10px; border-radius: 3px; background: #D9822B; flex: none}
-.s82{font-size: 12px; color: #4E5D55}
-.s83{font-weight: 500; color: #4E5D55; font-size: 13px}
-.s84{font-size: 13px; color: #7A3606; font-weight: 600}
-.s85{flex: 1; border-radius: 4px 4px 0 0; height: 120px; background: #1C6B45;}
-.s86{flex: 1; border-radius: 4px 4px 0 0; height: 118px; background: #1C6B45;}
-.s87{color: #4E5D55; border-bottom: 1px solid #DDE3DA}
-.s88{display: flex; justify-content: space-between; align-items: flex-start}
-.s89{flex: 1; border-radius: 3px 3px 0 0; background: #9FB3A6; height: 88%;}
-.s90{flex: 1; border-radius: 3px 3px 0 0; background: #9FB3A6; height: 85%;}
-.s91{display: flex; align-items: center; justify-content: space-between}
-.s92{display: flex; gap: 8px; align-items: center}
-.s93{font-size: 18px; font-weight: 800}
-.s94{display: block; font-size: 11px; font-weight: 500; color: #4E5D55}
-.s95{margin: 0; font-size: 12px; color: #4E5D55; text-align: center}
-.s96{margin: 0; font-size: 14px; font-weight: 700; color: #7A3606}
-.s97{position: absolute; left: 66.7%; transform: translateX(-50%)}
-.s98{position: absolute; left: 83.3%; transform: translateX(-50%)}
-.s99{font-size: 30px; font-weight: 800; margin-top: 4px}
-.s100{margin: 2px 0 0; font-size: 24px; font-weight: 800}
-.s101{font-size: 11px; color: #4E5D55}
-.s102{display: flex; align-items: center; gap: 10px}
-.s103{margin: 0; font-size: 22px; font-weight: 800}
-.s104{margin: 0; font-size: 15px; font-weight: 800}
-.s105{font-size: 14px; font-weight: 700}
-.s106{flex: 1 1 320px; font-size: 13px}
-.s107{font-size: 15px; color: #4E5D55}
-.s108{font-size: 13px; color: #4E5D55}
-.s109{position: absolute; right: 0}
-.s110{position: absolute; left: 0}
-.s111{margin: 0; font-weight: 700}
+.s23{display: block; margin-top: 2px; font-size: 13px; font-weight: 600; letter-spacing: 0; color: #4E5D55}
+.s24{font-size: 12px; font-weight: 500; color: #4E5D55}
+.s25{display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 12px}
+.s26{font-size: 11px; font-weight: 700; letter-spacing: 0.08em; color: #9FB3A6; padding: 0 8px 6px}
+.s27{margin: 0; font-size: 16px; font-weight: 700}
+.s28{display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 12px; font-weight: 700; color: #1C6B45; text-decoration: none}
+.s29{font-size: 11px; text-align: center; width: 44px}
+.s30{display: flex; align-items: center; justify-content: space-between; min-height: 46px; border: 1px solid #C9D3C6; background: #FFFFFF; border-radius: 12px; padding: 0 14px; font-size: 15px; font-weight: 600; color: #15241D; text-align: left}
+.s31{flex: none; width: 72px; text-align: center; font-size: 12px; font-weight: 800; border-radius: 8px; padding: 6px 0; background: #1C6B45; color: #FFFFFF;}
+.s32{margin: 4px 0 0; font-size: 28px; font-weight: 800; letter-spacing: -0.01em}
+.s33{margin: 6px 0 0; font-size: 30px; font-weight: 800}
+.s34{display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 14px 0; border-top: 1px solid #EEF1EC}
+.s35{font-size: 12px; font-weight: 700; color: #124A2F; background: #E3F0E8; border-radius: 8px; padding: 4px 8px}
+.s36{width: 14px; height: 14px; border-radius: 50%; margin-top: 3px; box-sizing: border-box; background: #1C6B45;}
+.s37{display: flex; flex-direction: column; gap: 2px}
+.s38{background: #FFFFFF; border: 1px solid #DDE3DA; border-radius: 14px; padding: 18px 20px; display: flex; flex-direction: column; gap: 12px}
+.s39{flex: 1; height: 10px; border-radius: 999px; background: #EEF1EC; overflow: hidden}
+.s40{display: flex; align-items: center; gap: 12px; min-height: 48px; border-bottom: 1px solid #EEF1EC}
+.s41{display: flex; align-items: center; gap: 12px; min-height: 64px; border-bottom: 1px solid #EEF1EC}
+.s42{display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); background: #FFFFFF; border-top: 1px solid #DDE3DA; height: 68px}
+.s43{width: 36px; height: 24px; border-radius: 6px; border: 2px dashed #B4500B; background: #FFFFFF;}
+.s44{display: flex; align-items: center; justify-content: center; height: 56px; border-radius: 14px; background: #1C6B45; color: #FFFFFF; font-size: 17px; font-weight: 700; text-decoration: none}
+.s45{display: flex; align-items: center; gap: 10px; padding: 0 8px}
+.s46{margin: 0; font-size: 13px; font-weight: 600; color: #4E5D55}
+.s47{flex: 1; border-radius: 3px 3px 0 0; background: #1C6B45; height: 81%;}
+.s48{padding: 0 10px 0 0; font-weight: 600; white-space: nowrap}
+.s49{display: flex; flex-direction: column; align-items: center}
+.s50{width: 100%; box-sizing: border-box; height: 40px; border: 1px solid #C9D3C6; border-radius: 10px; padding: 0 10px; font-size: 18px; font-weight: 700; color: #15241D}
+.s51{font-size: 12px; font-weight: 700; color: #7A3606; background: #FBEBDD; border-radius: 8px; padding: 4px 8px}
+.s52{height: 40px; padding: 0 14px; border-radius: 10px; border: 1px solid #C9D3C6; background: #FFFFFF; font-size: 13px; font-weight: 700; color: #15241D}
+.s53{font-size: 13px; font-weight: 600; color: #4E5D55}
+.s54{display: flex; gap: 12px; align-items: flex-start}
+.s55{display: flex; flex-direction: column; gap: 6px}
+.s56{min-height: 48px; border-radius: 10px; font-size: 14px; font-weight: 700; color: #15241D; border: 0; background: transparent; color: #4E5D55;}
+.s57{flex: 1; border-radius: 3px 3px 0 0; background: #1C6B45; height: 82%;}
+.s58{background: #FFFFFF; border: 1px solid #DDE3DA; border-radius: 16px; padding: 14px 16px; display: flex; flex-direction: column; gap: 10px}
+.s59{background: #FFFFFF; border: 1px solid #DDE3DA; border-radius: 14px; padding: 18px 20px; display: flex; flex-direction: column; gap: 14px}
+.s60{width: 14px; height: 14px; border-radius: 50%; margin-top: 3px; box-sizing: border-box; background: #FFFFFF; border: 2px solid #1C6B45;}
+.s61{display: flex; align-items: center; gap: 8px}
+.s62{display: inline-block; font-size: 12px; font-weight: 700; border-radius: 8px; padding: 4px 8px; background: #1C6B45; color: #FFFFFF;}
+.s63{height: 40px; border: 1px solid #C9D3C6; border-radius: 10px; padding: 0 10px; font-size: 14px; background: #FFFFFF; color: #15241D}
+.s64{flex: 1; display: flex; flex-direction: column; gap: 12px; padding: 24px 20px 16px}
+.s65{background: #FFFFFF; color: #15241D; border-radius: 18px; padding: 14px; display: flex; flex-direction: column; gap: 6px}
+.s66{width: 34px; text-align: right; font-weight: 700}
+.s67{margin: 0; font-weight: 700; text-align: right}
+.s68{width: 2px; height: 26px; background: #C9D3C6}
+.s69{margin: 0; font-size: 15px; font-weight: 700}
+.s70{display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 12px 0; border-top: 1px solid #EEF1EC}
+.s71{flex: 1; border-radius: 3px 3px 0 0; background: #9FB3A6; height: 94%;}
+.s72{font-size: 17px; font-weight: 800}
+.s73{margin: 6px 0 0; font-size: 30px; font-weight: 800; color: #1C6B45}
+.s74{display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-start}
+.s75{font-size: 12px; font-weight: 700}
+.s76{font-size: 14px; font-weight: 800}
+.s77{position: absolute; left: 50%; transform: translateX(-50%); font-weight: 700; color: #15241D}
+.s78{margin: 0; font-size: 13px; color: #4E5D55; font-weight: 600}
+.s79{padding: 12px 6px; font-weight: 700}
+.s80{padding: 10px 6px; font-weight: 800}
+.s81{display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px}
+.s82{width: 10px; height: 10px; border-radius: 3px; background: #1C6B45; flex: none}
+.s83{width: 10px; height: 10px; border-radius: 3px; background: #D9822B; flex: none}
+.s84{font-size: 12px; color: #4E5D55}
+.s85{font-weight: 500; color: #4E5D55; font-size: 13px}
+.s86{font-size: 13px; color: #7A3606; font-weight: 600}
+.s87{flex: 1; border-radius: 4px 4px 0 0; height: 120px; background: #1C6B45;}
+.s88{flex: 1; border-radius: 4px 4px 0 0; height: 118px; background: #1C6B45;}
+.s89{color: #4E5D55; border-bottom: 1px solid #DDE3DA}
+.s90{display: flex; justify-content: space-between; align-items: flex-start}
+.s91{flex: 1; border-radius: 3px 3px 0 0; background: #9FB3A6; height: 88%;}
+.s92{flex: 1; border-radius: 3px 3px 0 0; background: #9FB3A6; height: 85%;}
+.s93{display: flex; align-items: center; justify-content: space-between}
+.s94{display: flex; gap: 8px; align-items: center}
+.s95{font-size: 18px; font-weight: 800}
+.s96{display: block; font-size: 11px; font-weight: 500; color: #4E5D55}
+.s97{margin: 0; font-size: 12px; color: #4E5D55; text-align: center}
+.s98{margin: 0; font-size: 14px; font-weight: 700; color: #7A3606}
+.s99{position: absolute; left: 66.7%; transform: translateX(-50%)}
+.s100{position: absolute; left: 83.3%; transform: translateX(-50%)}
+.s101{font-size: 30px; font-weight: 800; margin-top: 4px}
+.s102{margin: 2px 0 0; font-size: 24px; font-weight: 800}
+.s103{font-size: 11px; color: #4E5D55}
+.s104{display: flex; align-items: center; gap: 10px}
+.s105{margin: 0; font-size: 22px; font-weight: 800}
+.s106{margin: 0; font-size: 15px; font-weight: 800}
+.s107{font-size: 14px; font-weight: 700}
+.s108{flex: 1 1 320px; font-size: 13px}
+.s109{font-size: 15px; color: #4E5D55}
+.s110{font-size: 13px; color: #4E5D55}
+.s111{position: absolute; right: 0}
+.s112{position: absolute; left: 0}
+.s113{margin: 0; font-weight: 700}

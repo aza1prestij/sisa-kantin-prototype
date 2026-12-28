@@ -14,18 +14,18 @@ const canvas = JSON.parse(fs.readFileSync(path.join(SRC, 'canvas.json'), 'utf8')
 const slugOf = (file) => (file === 'Main.dc.html' ? 'm01-sign-in' : file.replace(/\.dc\.html$/, ''));
 
 const META = {
-  'Main.dc.html': ['Canteen operator, Eco Warrior, teacher', 'PIN sign-in by school and role. Works offline.'],
-  'm02-today.dc.html': ['Canteen operator', 'Headcount, meals cooked and served, and the day\'s weighing checklist.'],
-  'm03-weigh.dc.html': ['Canteen operator', 'Pick the stage and edible/inedible, read the scale, tag the dish.'],
-  'm04-plate-station.dc.html': ['Eco Warriors', 'Big-button mode at the tray return: tray count and two bins.'],
-  'm05-menu.dc.html': ['Canteen operator', 'Today\'s dishes, portion sizes by school level, and least-eaten alerts.'],
-  'm06-review.dc.html': ['Canteen operator', 'Day totals by stage, gaps to fix, and offline sync status.'],
-  'w07-school-overview.dc.html': ['School head / teacher', 'Waste per meal against baseline and progress to the 15/20/25% gates.'],
-  'w08-dishes.dc.html': ['School head / canteen', 'Least-eaten dishes, cook-to-headcount guidance and eating time.'],
-  'w09-completeness.dc.html': ['Coordinating teacher', 'Which weighings are missing or flagged, and gate eligibility.'],
-  'w10-district.dc.html': ['PPD / JPN', 'Cohort median, spread of school results and the school league table.'],
-  'w11-gates.dc.html': ['KPM', 'The four gate checks for a phase and the funding-release decision.'],
-  'w12-sdg-export.dc.html': ['KPM', 'Food-service figures for SDG 12.3.1(b), with the reporting route.']
+  'Main.dc.html': ['Pengusaha kantin, Eco Warrior, guru', 'Log masuk dengan PIN mengikut sekolah dan peranan. Boleh digunakan tanpa talian.'],
+  'm02-today.dc.html': ['Pengusaha kantin', 'Jangkaan bilangan murid, hidangan yang dimasak dan dihidangkan, serta senarai timbangan hari ini.'],
+  'm03-weigh.dc.html': ['Pengusaha kantin', 'Pilih peringkat dan jenis sisa, baca penimbang dan tandakan menu.'],
+  'm04-plate-station.dc.html': ['Eco Warriors', 'Mod butang besar di tempat pemulangan dulang: kiraan dulang dan dua tong.'],
+  'm05-menu.dc.html': ['Pengusaha kantin', 'Menu hari ini, saiz hidangan mengikut tahap sekolah dan amaran menu yang paling banyak dibuang.'],
+  'm06-review.dc.html': ['Pengusaha kantin', 'Jumlah harian mengikut peringkat, perkara yang perlu disemak dan status penyegerakan.'],
+  'w07-school-overview.dc.html': ['Guru besar / guru', 'Sisa setiap hidangan berbanding garis dasar dan kemajuan ke arah ambang 15/20/25%.'],
+  'w08-dishes.dc.html': ['Guru besar / pengusaha kantin', 'Menu paling banyak dibuang, panduan memasak mengikut bilangan murid dan masa makan.'],
+  'w09-completeness.dc.html': ['Guru penyelaras', 'Timbangan yang tiada atau ditanda, dan kelayakan untuk ujian ambang.'],
+  'w10-district.dc.html': ['PPD / JPN', 'Median kohort, taburan keputusan dan jadual kedudukan sekolah.'],
+  'w11-gates.dc.html': ['KPM', 'Empat ujian ambang bagi setiap fasa dan keputusan pengeluaran peruntukan.'],
+  'w12-sdg-export.dc.html': ['KPM', 'Angka sektor perkhidmatan makanan untuk SDG 12.3.1(b) beserta laluan pelaporan.']
 };
 
 const order = canvas.order;
@@ -69,10 +69,10 @@ DCLite.mount(document.getElementById('dc-root'), document.getElementById('dc-tpl
 </script>`;
   const prev = pages[p.idx - 1], next = pages[p.idx + 1];
   const navLink = (q, label) => q ? `<a href="/${q.slug}" class="pt-btn">${label}</a>` : `<span class="pt-btn pt-off">${label}</span>`;
-  const bar = `<header class="pt-bar" aria-label="Prototype navigation">
-  <a href="/" class="pt-home">Sisa Kantin <span>prototype</span></a>
+  const bar = `<header class="pt-bar" aria-label="Navigasi prototaip">
+  <a href="/" class="pt-home">Sisa Kantin <span>prototaip</span></a>
   <span class="pt-title">${p.title}</span>
-  <nav class="pt-nav">${navLink(prev, '← Prev')}${navLink(next, 'Next →')}</nav>
+  <nav class="pt-nav">${navLink(prev, '← Sebelum')}${navLink(next, 'Seterusnya →')}</nav>
 </header>`;
 
   const body = p.mobile
@@ -116,12 +116,12 @@ const card = (p) => `
       </a>`;
 const mobile = pages.filter((p) => p.mobile), web = pages.filter((p) => !p.mobile);
 const index = `<!doctype html>
-<html lang="en">
+<html lang="ms">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sisa Kantin — clickable prototype</title>
-<meta name="description" content="Clickable prototype of the Sisa Kantin school canteen food-waste weighing platform: 6 mobile capture screens and 6 web dashboards.">
+<title>Sisa Kantin — prototaip interaktif</title>
+<meta name="description" content="Prototaip interaktif platform penimbangan sisa makanan kantin sekolah Sisa Kantin: 6 skrin aplikasi telefon dan 6 papan pemuka web.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -130,28 +130,29 @@ const index = `<!doctype html>
 <body class="ix">
 <header class="ix-hero">
   <div class="ix-wrap">
-    <p class="ix-kicker">Prototype · Sample data</p>
+    <p class="ix-kicker">Prototaip · Data contoh</p>
     <h1>Sisa Kantin</h1>
-    <p class="ix-lede">The weighing platform behind the Sustainability Ecosystem Framework for food waste in Malaysian public school canteens. Canteen teams and Eco Warriors weigh waste on a phone; schools, districts and KPM see progress against the 15% gate, 20% target and 25% stretch, and the data feeds SDG Indicator 12.3.1(b).</p>
+    <p class="ix-lede">Platform penimbangan bagi Rangka Kerja Ekosistem Kelestarian untuk sisa makanan di kantin sekolah awam Malaysia. Pengusaha kantin dan Eco Warriors menimbang sisa menggunakan telefon. Sekolah, daerah dan KPM pula memantau kemajuan berbanding ambang 15%, sasaran 20% dan sasaran tinggi 25%, manakala data yang dikumpulkan menyokong pelaporan Penunjuk SDG 12.3.1(b).</p>
+    <p class="ix-en">Clickable prototype of the Sisa Kantin canteen food-waste weighing platform.</p>
     <div class="ix-ctas">
-      <a class="ix-cta" href="/${pages[0].slug}">Start with the mobile app</a>
-      <a class="ix-cta ix-cta2" href="/${web[0].slug}">Open the dashboards</a>
+      <a class="ix-cta" href="/${pages[0].slug}">Mula dengan aplikasi telefon</a>
+      <a class="ix-cta ix-cta2" href="/${web[0].slug}">Buka papan pemuka</a>
     </div>
   </div>
 </header>
 <main class="ix-wrap">
   <section>
-    <h2>Mobile capture app <span>canteen operators &amp; Eco Warriors · Bahasa Malaysia first</span></h2>
+    <h2>Aplikasi telefon <span>Pengusaha kantin &amp; Eco Warriors · Mobile capture app</span></h2>
     <div class="ix-grid">${mobile.map(card).join('')}
     </div>
   </section>
   <section>
-    <h2>Web dashboards <span>school · district · national</span></h2>
+    <h2>Papan pemuka web <span>Sekolah · daerah · kebangsaan · Web dashboards</span></h2>
     <div class="ix-grid ix-grid-wide">${web.map(card).join('')}
     </div>
   </section>
   <footer class="ix-foot">
-    <p><b>About this prototype.</b> All schools, figures and dates are illustrative sample data, kept consistent with the framework's working figures (17.4% of food input wasted, RM3,720 per school per year, about half of it in the kitchen). No real school or student data is shown. Phase names follow the draft six-phase plan (January 2027 – June 2031), which is still being finalised.</p>
+    <p><b>Mengenai prototaip ini.</b> Semua sekolah, angka dan tarikh ialah data contoh yang selaras dengan angka kerja rangka kerja ini (17.4% input makanan dibuang, RM3,720 bagi setiap sekolah setahun, kira-kira separuh daripadanya berlaku di dapur). Tiada data sebenar sekolah atau murid dipaparkan. Nama fasa mengikut draf pelan enam fasa (Januari 2027 – Jun 2031) yang masih dimuktamadkan.</p>
   </footer>
 </main>
 </body>

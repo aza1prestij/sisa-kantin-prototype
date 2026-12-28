@@ -39,6 +39,7 @@ body { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; color: #15241D; 
 .ix-kicker { margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #F2B37A; }
 .ix-hero h1 { margin: 8px 0 12px; font-size: clamp(40px, 6vw, 64px); font-weight: 800; letter-spacing: -0.02em; }
 .ix-lede { margin: 0; max-width: 760px; font-size: 18px; line-height: 1.55; color: #DCE6DF; }
+.ix-en { margin: 10px 0 0; font-size: 14px; color: #B9C7BE; }
 .ix-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
 .ix-cta { display: inline-flex; align-items: center; min-height: 48px; padding: 0 20px; border-radius: 12px; background: #F2B37A;
   color: #15241D; font-weight: 800; text-decoration: none; }
@@ -67,7 +68,7 @@ body { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; color: #15241D; 
 
 /* dashboards at phone width */
 @media (max-width: 700px) {
-  .pt-web #dc-root nav[aria-label="Dashboard"] { max-width: none !important; }
+  .pt-web #dc-root nav[aria-label="Papan pemuka"] { max-width: none !important; }
   .pt-web #dc-root main { padding: 20px 16px 32px !important; }
   .pt-web #dc-root div[style*="height: 18px"] span { font-size: 10px !important; }
 }

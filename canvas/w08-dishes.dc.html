@@ -1,8 +1,8 @@
 <!doctype html>
-<html lang="en">
+<html lang="ms">
 <head>
 <meta charset="utf-8">
-<title>Sisa Kantin — Dishes and headcount</title>
+<title>Sisa Kantin — Menu dan bilangan murid</title>
 <script src="./support.js"></script>
 </head>
 <body>
@@ -17,41 +17,41 @@ th{text-align:left;font-weight:600}
 </style>
 </helmet>
 <div style="min-height: 960px; box-sizing: border-box; background: #F4F6F2; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; color: #15241D; display: flex; flex-wrap: wrap">
-  <nav aria-label="Dashboard" style="flex: 1 1 220px; max-width: 260px; box-sizing: border-box; background: #15241D; color: #FFFFFF; padding: 24px 16px; display: flex; flex-direction: column; gap: 20px">
+  <nav aria-label="Papan pemuka" style="flex: 1 1 220px; max-width: 260px; box-sizing: border-box; background: #15241D; color: #FFFFFF; padding: 24px 16px; display: flex; flex-direction: column; gap: 20px">
     <div style="display: flex; align-items: center; gap: 10px; padding: 0 8px">
       <span style="width: 32px; height: 32px; border-radius: 9px; background: #1C6B45; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16"></path><path d="M5 8h14l-2 8H7z"></path></svg></span>
       <span style="font-size: 17px; font-weight: 800">Sisa Kantin</span>
     </div>
     <div style="display: flex; flex-direction: column; gap: 2px">
-      <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.08em; color: #9FB3A6; padding: 0 8px 6px">SCHOOL</span>
-      <a href="w07-school-overview.dc.html" style="padding: 10px 8px; border-radius: 8px; color: #DCE6DF; font-size: 14px; font-weight: 500; text-decoration: none">Overview</a>
-      <a href="w08-dishes.dc.html" aria-current="page" style="padding: 10px 8px; border-radius: 8px; background: #22362B; color: #FFFFFF; font-size: 14px; font-weight: 700; text-decoration: none">Dishes &amp; headcount</a>
-      <a href="w09-completeness.dc.html" style="padding: 10px 8px; border-radius: 8px; color: #DCE6DF; font-size: 14px; font-weight: 500; text-decoration: none">Data completeness</a>
-      <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.08em; color: #9FB3A6; padding: 14px 8px 6px">DISTRICT · STATE</span>
-      <a href="w10-district.dc.html" style="padding: 10px 8px; border-radius: 8px; color: #DCE6DF; font-size: 14px; font-weight: 500; text-decoration: none">Cohort progress</a>
-      <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.08em; color: #9FB3A6; padding: 14px 8px 6px">NATIONAL · KPM</span>
-      <a href="w11-gates.dc.html" style="padding: 10px 8px; border-radius: 8px; color: #DCE6DF; font-size: 14px; font-weight: 500; text-decoration: none">Gate evaluator</a>
-      <a href="w12-sdg-export.dc.html" style="padding: 10px 8px; border-radius: 8px; color: #DCE6DF; font-size: 14px; font-weight: 500; text-decoration: none">SDG 12.3.1(b) export</a>
+      <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.08em; color: #9FB3A6; padding: 0 8px 6px">SEKOLAH</span>
+      <a href="w07-school-overview.dc.html" style="padding: 10px 8px; border-radius: 8px; color: #DCE6DF; font-size: 14px; font-weight: 500; text-decoration: none">Ringkasan sekolah</a>
+      <a href="w08-dishes.dc.html" aria-current="page" style="padding: 10px 8px; border-radius: 8px; background: #22362B; color: #FFFFFF; font-size: 14px; font-weight: 700; text-decoration: none">Menu &amp; bilangan murid</a>
+      <a href="w09-completeness.dc.html" style="padding: 10px 8px; border-radius: 8px; color: #DCE6DF; font-size: 14px; font-weight: 500; text-decoration: none">Kelengkapan data</a>
+      <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.08em; color: #9FB3A6; padding: 14px 8px 6px">DAERAH · NEGERI</span>
+      <a href="w10-district.dc.html" style="padding: 10px 8px; border-radius: 8px; color: #DCE6DF; font-size: 14px; font-weight: 500; text-decoration: none">Kemajuan kohort</a>
+      <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.08em; color: #9FB3A6; padding: 14px 8px 6px">KEBANGSAAN · KPM</span>
+      <a href="w11-gates.dc.html" style="padding: 10px 8px; border-radius: 8px; color: #DCE6DF; font-size: 14px; font-weight: 500; text-decoration: none">Penilaian ambang</a>
+      <a href="w12-sdg-export.dc.html" style="padding: 10px 8px; border-radius: 8px; color: #DCE6DF; font-size: 14px; font-weight: 500; text-decoration: none">Eksport SDG 12.3.1(b)</a>
     </div>
   </nav>
   <main style="flex: 999 1 560px; min-width: 0; box-sizing: border-box; padding: 28px 32px 40px; display: flex; flex-direction: column; gap: 20px">
     <header style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 12px">
       <div>
-        <p style="margin: 0; font-size: 13px; font-weight: 600; color: #4E5D55">SK Pilot 01 · Pillar 1: Prevent</p>
-        <h1 style="margin: 4px 0 0; font-size: 28px; font-weight: 800; letter-spacing: -0.01em">Dishes &amp; headcount</h1>
+        <p style="margin: 0; font-size: 13px; font-weight: 600; color: #4E5D55">SK Pilot 01 · Tonggak 1: Cegah</p>
+        <h1 style="margin: 4px 0 0; font-size: 28px; font-weight: 800; letter-spacing: -0.01em">Menu &amp; bilangan murid<span style="display: block; margin-top: 2px; font-size: 13px; font-weight: 600; letter-spacing: 0; color: #4E5D55">Dishes &amp; headcount</span></h1>
       </div>
-      <span style="font-size: 12px; font-weight: 700; color: #7A3606; background: #FBEBDD; border-radius: 999px; padding: 6px 10px">Sample data</span>
+      <span style="font-size: 12px; font-weight: 700; color: #7A3606; background: #FBEBDD; border-radius: 999px; padding: 6px 10px">Data contoh</span>
     </header>
     <div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-start">
       <section style="flex: 3 1 480px; min-width: 0; background: #FFFFFF; border: 1px solid #DDE3DA; border-radius: 14px; padding: 18px 20px; display: flex; flex-direction: column; gap: 10px">
         <div>
-          <h2 style="margin: 0; font-size: 16px; font-weight: 700">Least-eaten dishes</h2>
-          <p style="margin: 2px 0 0; font-size: 12px; color: #4E5D55">Share of each portion left on plates, from dish-tagged weighings, weeks 5–12</p>
+          <h2 style="margin: 0; font-size: 16px; font-weight: 700">Menu paling banyak dibuang <span style="font-size: 12px; font-weight: 500; color: #4E5D55">· Least-eaten dishes</span></h2>
+          <p style="margin: 2px 0 0; font-size: 12px; color: #4E5D55">Peratusan setiap hidangan yang ditinggalkan di pinggan, daripada timbangan bertanda menu, minggu 5–12</p>
         </div>
         <div style="overflow-x: auto">
           <table style="width: 100%; border-collapse: collapse; font-size: 13px; min-width: 560px">
             <thead>
-              <tr style="color: #4E5D55; border-bottom: 1px solid #DDE3DA"><th style="padding: 8px 6px">Dish</th><th style="padding: 8px 6px">Served</th><th style="padding: 8px 6px">Portion</th><th style="padding: 8px 6px; width: 34%">Left on plate</th><th style="padding: 8px 6px">Action</th></tr>
+              <tr style="color: #4E5D55; border-bottom: 1px solid #DDE3DA"><th style="padding: 8px 6px">Menu</th><th style="padding: 8px 6px">Dihidangkan</th><th style="padding: 8px 6px">Saiz hidangan</th><th style="padding: 8px 6px; width: 34%">Baki di pinggan</th><th style="padding: 8px 6px">Tindakan</th></tr>
             </thead>
             <tbody>
               <sc-for list="{{ dishes }}" as="d" hint-placeholder-count="5">
@@ -71,29 +71,29 @@ th{text-align:left;font-weight:600}
             </tbody>
           </table>
         </div>
-        <p style="margin: 0; font-size: 12px; color: #4E5D55">Dishes above 25% left are flagged for recipe or portion redesign with the canteen operator.</p>
+        <p style="margin: 0; font-size: 12px; color: #4E5D55">Menu dengan baki melebihi 25% ditanda untuk reka semula resipi atau saiz hidangan bersama pengusaha kantin.</p>
       </section>
       <section style="flex: 2 1 320px; min-width: 0; background: #FFFFFF; border: 1px solid #DDE3DA; border-radius: 14px; padding: 18px 20px; display: flex; flex-direction: column; gap: 14px">
         <div>
-          <h2 style="margin: 0; font-size: 16px; font-weight: 700">Cook to headcount: tomorrow</h2>
-          <p style="margin: 2px 0 0; font-size: 12px; color: #4E5D55">Friday, 15 Jan 2027</p>
+          <h2 style="margin: 0; font-size: 16px; font-weight: 700">Masak mengikut bilangan murid: esok <span style="font-size: 12px; font-weight: 500; color: #4E5D55">· Cook to headcount</span></h2>
+          <p style="margin: 2px 0 0; font-size: 12px; color: #4E5D55">Jumaat, 15 Jan 2027</p>
         </div>
         <dl style="margin: 0; display: grid; grid-template-columns: 1fr auto; row-gap: 8px; font-size: 13px">
-          <dt style="color: #4E5D55">Pupils enrolled</dt><dd style="margin: 0; font-weight: 700; text-align: right">412</dd>
-          <dt style="color: #4E5D55">Expected present (4-wk avg 96%)</dt><dd style="margin: 0; font-weight: 700; text-align: right">396</dd>
-          <dt style="color: #4E5D55">Canteen buy rate (4-wk avg)</dt><dd style="margin: 0; font-weight: 700; text-align: right">35%</dd>
-          <dt style="color: #4E5D55">Expected eaters</dt><dd style="margin: 0; font-weight: 700; text-align: right">138</dd>
-          <dt style="color: #4E5D55">Safety buffer</dt><dd style="margin: 0; font-weight: 700; text-align: right">+5%</dd>
+          <dt style="color: #4E5D55">Murid berdaftar</dt><dd style="margin: 0; font-weight: 700; text-align: right">412</dd>
+          <dt style="color: #4E5D55">Jangkaan hadir (purata 4 minggu: 96%)</dt><dd style="margin: 0; font-weight: 700; text-align: right">396</dd>
+          <dt style="color: #4E5D55">Kadar pembelian di kantin (purata 4 minggu)</dt><dd style="margin: 0; font-weight: 700; text-align: right">35%</dd>
+          <dt style="color: #4E5D55">Jangkaan murid makan</dt><dd style="margin: 0; font-weight: 700; text-align: right">138</dd>
+          <dt style="color: #4E5D55">Lebihan keselamatan</dt><dd style="margin: 0; font-weight: 700; text-align: right">+5%</dd>
         </dl>
         <div style="display: flex; justify-content: space-between; align-items: center; background: #E3F0E8; border-radius: 12px; padding: 14px 16px">
           <div>
-            <p style="margin: 0; font-size: 12px; font-weight: 600; color: #124A2F">Recommended to cook</p>
-            <p style="margin: 0; font-size: 30px; font-weight: 800; color: #124A2F">145 portions</p>
+            <p style="margin: 0; font-size: 12px; font-weight: 600; color: #124A2F">Disyorkan untuk dimasak</p>
+            <p style="margin: 0; font-size: 30px; font-weight: 800; color: #124A2F">145 hidangan</p>
           </div>
-          <p style="margin: 0; font-size: 12px; color: #124A2F; text-align: right">Usual: 160<br><b>−15 portions</b></p>
+          <p style="margin: 0; font-size: 12px; color: #124A2F; text-align: right">Kebiasaannya: 160<br><b>−15 hidangan</b></p>
         </div>
-        <h3 style="margin: 4px 0 0; font-size: 14px; font-weight: 700">Cooked vs served, last 10 days</h3>
-        <div role="img" aria-label="Portions cooked versus served for the last 10 days; the gap narrows from about 20 to about 8 portions" style="display: flex; align-items: flex-end; gap: 6px; height: 110px; border-bottom: 1px solid #C9D3C6">
+        <h3 style="margin: 4px 0 0; font-size: 14px; font-weight: 700">Dimasak berbanding dihidangkan, 10 hari lepas</h3>
+        <div role="img" aria-label="Hidangan dimasak berbanding dihidangkan dalam 10 hari lepas; jurang mengecil daripada kira-kira 20 kepada kira-kira 8 hidangan" style="display: flex; align-items: flex-end; gap: 6px; height: 110px; border-bottom: 1px solid #C9D3C6">
           <sc-for list="{{ days }}" as="day" hint-placeholder-count="10">
             <div style="flex: 1; display: flex; align-items: flex-end; gap: 2px; height: 100%">
               <div style="{{ day.cooked }}"></div><div style="{{ day.served }}"></div>
@@ -101,20 +101,20 @@ th{text-align:left;font-weight:600}
           </sc-for>
         </div>
         <div style="display: flex; gap: 16px; font-size: 12px; color: #4E5D55">
-          <span><span style="display: inline-block; width: 10px; height: 10px; border-radius: 2px; background: #9FB3A6"></span> Cooked</span>
-          <span><span style="display: inline-block; width: 10px; height: 10px; border-radius: 2px; background: #1C6B45"></span> Served</span>
+          <span><span style="display: inline-block; width: 10px; height: 10px; border-radius: 2px; background: #9FB3A6"></span> Dimasak</span>
+          <span><span style="display: inline-block; width: 10px; height: 10px; border-radius: 2px; background: #1C6B45"></span> Dihidangkan</span>
         </div>
       </section>
     </div>
     <section style="background: #FFFFFF; border: 1px solid #DDE3DA; border-radius: 14px; padding: 18px 20px; display: flex; flex-wrap: wrap; gap: 24px; align-items: center">
       <div style="flex: 1 1 240px">
-        <h2 style="margin: 0; font-size: 16px; font-weight: 700">Eating time</h2>
-        <p style="margin: 4px 0 0; font-size: 13px; color: #4E5D55; line-height: 1.5">Framework minimum is 20 minutes seated eating time. Plate waste rises when breaks are shorter.</p>
+        <h2 style="margin: 0; font-size: 16px; font-weight: 700">Masa makan <span style="font-size: 12px; font-weight: 500; color: #4E5D55">· Eating time</span></h2>
+        <p style="margin: 4px 0 0; font-size: 13px; color: #4E5D55; line-height: 1.5">Rangka kerja menetapkan sekurang-kurangnya 20 minit masa makan sambil duduk. Sisa pinggan meningkat apabila waktu rehat lebih singkat.</p>
       </div>
       <div style="display: flex; gap: 24px; flex-wrap: wrap">
-        <div><p style="margin: 0; font-size: 12px; color: #4E5D55">Rehat 1</p><p style="margin: 0; font-size: 22px; font-weight: 800; color: #1C6B45">20 min</p></div>
-        <div><p style="margin: 0; font-size: 12px; color: #4E5D55">Rehat 2</p><p style="margin: 0; font-size: 22px; font-weight: 800; color: #7A3606">15 min</p></div>
-        <div><p style="margin: 0; font-size: 12px; color: #4E5D55">Plate waste gap</p><p style="margin: 0; font-size: 22px; font-weight: 800">+6 g/meal in Rehat 2</p></div>
+        <div><p style="margin: 0; font-size: 12px; color: #4E5D55">Rehat 1</p><p style="margin: 0; font-size: 22px; font-weight: 800; color: #1C6B45">20 minit</p></div>
+        <div><p style="margin: 0; font-size: 12px; color: #4E5D55">Rehat 2</p><p style="margin: 0; font-size: 22px; font-weight: 800; color: #7A3606">15 minit</p></div>
+        <div><p style="margin: 0; font-size: 12px; color: #4E5D55">Jurang sisa pinggan</p><p style="margin: 0; font-size: 22px; font-weight: 800">+6 g sehidangan pada Rehat 2</p></div>
       </div>
     </section>
   </main>
@@ -126,11 +126,11 @@ class Component extends DCLogic {
     const tag = (kind) => 'display: inline-block; font-size: 12px; font-weight: 700; border-radius: 8px; padding: 4px 8px; ' +
       (kind === 'red' ? 'background: #FBEBDD; color: #7A3606;' : kind === 'watch' ? 'background: #EEF1EC; color: #15241D;' : 'background: #E3F0E8; color: #124A2F;');
     const dishes = [
-      { name: 'Sayur campur', served: 8, portion: '60 g', pct: 41, action: 'Redesign recipe', kind: 'red' },
-      { name: 'Ikan masak kicap', served: 6, portion: '80 g', pct: 28, action: 'Smaller portion', kind: 'red' },
-      { name: 'Bubur kacang hijau', served: 5, portion: '120 g', pct: 19, action: 'Monitor', kind: 'watch' },
-      { name: 'Mee goreng', served: 10, portion: '130 g', pct: 12, action: 'On track', kind: 'ok' },
-      { name: 'Nasi lemak', served: 12, portion: '150 g', pct: 9, action: 'On track', kind: 'ok' }
+      { name: 'Sayur campur', served: 8, portion: '60 g', pct: 41, action: 'Reka semula resipi', kind: 'red' },
+      { name: 'Ikan masak kicap', served: 6, portion: '80 g', pct: 28, action: 'Kecilkan hidangan', kind: 'red' },
+      { name: 'Bubur kacang hijau', served: 5, portion: '120 g', pct: 19, action: 'Pantau', kind: 'watch' },
+      { name: 'Mee goreng', served: 10, portion: '130 g', pct: 12, action: 'Baik', kind: 'ok' },
+      { name: 'Nasi lemak', served: 12, portion: '150 g', pct: 9, action: 'Baik', kind: 'ok' }
     ].map((d) => ({ ...d, left: d.pct + '%', tagStyle: tag(d.kind),
       bar: 'height: 100%; width: ' + Math.round(d.pct / 50 * 100) + '%; background: ' + (d.pct > 25 ? '#D9822B' : '#1C6B45') + ';' }));
     const cooked = [160, 160, 158, 160, 155, 150, 150, 148, 145, 145];

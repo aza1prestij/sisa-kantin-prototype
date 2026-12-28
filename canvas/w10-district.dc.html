@@ -1,8 +1,8 @@
 <!doctype html>
-<html lang="en">
+<html lang="ms">
 <head>
 <meta charset="utf-8">
-<title>Sisa Kantin — Cohort progress</title>
+<title>Sisa Kantin — Kemajuan kohort</title>
 <script src="./support.js"></script>
 </head>
 <body>
@@ -17,59 +17,59 @@ th{text-align:left;font-weight:600}
 </style>
 </helmet>
 <div style="min-height: 960px; box-sizing: border-box; background: #F4F6F2; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; color: #15241D; display: flex; flex-wrap: wrap">
-  <nav aria-label="Dashboard" style="flex: 1 1 220px; max-width: 260px; box-sizing: border-box; background: #15241D; color: #FFFFFF; padding: 24px 16px; display: flex; flex-direction: column; gap: 20px">
+  <nav aria-label="Papan pemuka" style="flex: 1 1 220px; max-width: 260px; box-sizing: border-box; background: #15241D; color: #FFFFFF; padding: 24px 16px; display: flex; flex-direction: column; gap: 20px">
     <div style="display: flex; align-items: center; gap: 10px; padding: 0 8px">
       <span style="width: 32px; height: 32px; border-radius: 9px; background: #1C6B45; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16"></path><path d="M5 8h14l-2 8H7z"></path></svg></span>
       <span style="font-size: 17px; font-weight: 800">Sisa Kantin</span>
     </div>
     <div style="display: flex; flex-direction: column; gap: 2px">
-      <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.08em; color: #9FB3A6; padding: 0 8px 6px">SCHOOL</span>
-      <a href="w07-school-overview.dc.html" style="padding: 10px 8px; border-radius: 8px; color: #DCE6DF; font-size: 14px; font-weight: 500; text-decoration: none">Overview</a>
-      <a href="w08-dishes.dc.html" style="padding: 10px 8px; border-radius: 8px; color: #DCE6DF; font-size: 14px; font-weight: 500; text-decoration: none">Dishes &amp; headcount</a>
-      <a href="w09-completeness.dc.html" style="padding: 10px 8px; border-radius: 8px; color: #DCE6DF; font-size: 14px; font-weight: 500; text-decoration: none">Data completeness</a>
-      <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.08em; color: #9FB3A6; padding: 14px 8px 6px">DISTRICT · STATE</span>
-      <a href="w10-district.dc.html" aria-current="page" style="padding: 10px 8px; border-radius: 8px; background: #22362B; color: #FFFFFF; font-size: 14px; font-weight: 700; text-decoration: none">Cohort progress</a>
-      <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.08em; color: #9FB3A6; padding: 14px 8px 6px">NATIONAL · KPM</span>
-      <a href="w11-gates.dc.html" style="padding: 10px 8px; border-radius: 8px; color: #DCE6DF; font-size: 14px; font-weight: 500; text-decoration: none">Gate evaluator</a>
-      <a href="w12-sdg-export.dc.html" style="padding: 10px 8px; border-radius: 8px; color: #DCE6DF; font-size: 14px; font-weight: 500; text-decoration: none">SDG 12.3.1(b) export</a>
+      <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.08em; color: #9FB3A6; padding: 0 8px 6px">SEKOLAH</span>
+      <a href="w07-school-overview.dc.html" style="padding: 10px 8px; border-radius: 8px; color: #DCE6DF; font-size: 14px; font-weight: 500; text-decoration: none">Ringkasan sekolah</a>
+      <a href="w08-dishes.dc.html" style="padding: 10px 8px; border-radius: 8px; color: #DCE6DF; font-size: 14px; font-weight: 500; text-decoration: none">Menu &amp; bilangan murid</a>
+      <a href="w09-completeness.dc.html" style="padding: 10px 8px; border-radius: 8px; color: #DCE6DF; font-size: 14px; font-weight: 500; text-decoration: none">Kelengkapan data</a>
+      <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.08em; color: #9FB3A6; padding: 14px 8px 6px">DAERAH · NEGERI</span>
+      <a href="w10-district.dc.html" aria-current="page" style="padding: 10px 8px; border-radius: 8px; background: #22362B; color: #FFFFFF; font-size: 14px; font-weight: 700; text-decoration: none">Kemajuan kohort</a>
+      <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.08em; color: #9FB3A6; padding: 14px 8px 6px">KEBANGSAAN · KPM</span>
+      <a href="w11-gates.dc.html" style="padding: 10px 8px; border-radius: 8px; color: #DCE6DF; font-size: 14px; font-weight: 500; text-decoration: none">Penilaian ambang</a>
+      <a href="w12-sdg-export.dc.html" style="padding: 10px 8px; border-radius: 8px; color: #DCE6DF; font-size: 14px; font-weight: 500; text-decoration: none">Eksport SDG 12.3.1(b)</a>
     </div>
   </nav>
   <main style="flex: 999 1 560px; min-width: 0; box-sizing: border-box; padding: 28px 32px 40px; display: flex; flex-direction: column; gap: 20px">
     <header style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 12px">
       <div>
-        <p style="margin: 0; font-size: 13px; font-weight: 600; color: #4E5D55">PPD Pilot · Phase 1 pilot cohort · Term 1, 2027</p>
-        <h1 style="margin: 4px 0 0; font-size: 28px; font-weight: 800; letter-spacing: -0.01em">Cohort progress</h1>
+        <p style="margin: 0; font-size: 13px; font-weight: 600; color: #4E5D55">PPD Pilot · Kohort perintis Fasa 1 · Penggal 1, 2027</p>
+        <h1 style="margin: 4px 0 0; font-size: 28px; font-weight: 800; letter-spacing: -0.01em">Kemajuan kohort<span style="display: block; margin-top: 2px; font-size: 13px; font-weight: 600; letter-spacing: 0; color: #4E5D55">Cohort progress</span></h1>
       </div>
       <div style="display: flex; gap: 8px; align-items: center">
-        <span style="font-size: 12px; font-weight: 700; color: #7A3606; background: #FBEBDD; border-radius: 999px; padding: 6px 10px">Sample data</span>
-        <button style="height: 40px; padding: 0 14px; border-radius: 10px; border: 1px solid #C9D3C6; background: #FFFFFF; font-size: 13px; font-weight: 700; color: #15241D">Export CSV</button>
+        <span style="font-size: 12px; font-weight: 700; color: #7A3606; background: #FBEBDD; border-radius: 999px; padding: 6px 10px">Data contoh</span>
+        <button style="height: 40px; padding: 0 14px; border-radius: 10px; border: 1px solid #C9D3C6; background: #FFFFFF; font-size: 13px; font-weight: 700; color: #15241D">Eksport CSV</button>
       </div>
     </header>
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px">
       <section style="background: #FFFFFF; border: 1px solid #DDE3DA; border-radius: 14px; padding: 16px">
-        <p style="margin: 0; font-size: 13px; color: #4E5D55">Cohort median reduction</p>
+        <p style="margin: 0; font-size: 13px; color: #4E5D55">Median pengurangan kohort</p>
         <p style="margin: 6px 0 0; font-size: 30px; font-weight: 800; color: #1C6B45">−16.4%</p>
-        <p style="margin: 2px 0 0; font-size: 12px; color: #4E5D55">Gate 15% · target 20%</p>
+        <p style="margin: 2px 0 0; font-size: 12px; color: #4E5D55">Ambang 15% · sasaran 20%</p>
       </section>
       <section style="background: #FFFFFF; border: 1px solid #DDE3DA; border-radius: 14px; padding: 16px">
-        <p style="margin: 0; font-size: 13px; color: #4E5D55">Schools with valid data</p>
+        <p style="margin: 0; font-size: 13px; color: #4E5D55">Sekolah dengan data sah</p>
         <p style="margin: 6px 0 0; font-size: 30px; font-weight: 800">11 / 12</p>
-        <p style="margin: 2px 0 0; font-size: 12px; color: #4E5D55">At least 80% complete</p>
+        <p style="margin: 2px 0 0; font-size: 12px; color: #4E5D55">Sekurang-kurangnya 80% lengkap</p>
       </section>
       <section style="background: #FFFFFF; border: 1px solid #DDE3DA; border-radius: 14px; padding: 16px">
-        <p style="margin: 0; font-size: 13px; color: #4E5D55">Surplus redistributed</p>
+        <p style="margin: 0; font-size: 13px; color: #4E5D55">Lebihan makanan diagih semula</p>
         <p style="margin: 6px 0 0; font-size: 30px; font-weight: 800">312 kg</p>
-        <p style="margin: 2px 0 0; font-size: 12px; color: #4E5D55">Pillar 2 · 4 partner schools</p>
+        <p style="margin: 2px 0 0; font-size: 12px; color: #4E5D55">Tonggak 2 · 4 sekolah rakan</p>
       </section>
       <section style="background: #FFFFFF; border: 1px solid #DDE3DA; border-radius: 14px; padding: 16px">
-        <p style="margin: 0; font-size: 13px; color: #4E5D55">Composted or BSFL</p>
+        <p style="margin: 0; font-size: 13px; color: #4E5D55">Dikompos atau BSFL</p>
         <p style="margin: 6px 0 0; font-size: 30px; font-weight: 800">1.9 t</p>
-        <p style="margin: 2px 0 0; font-size: 12px; color: #4E5D55">Pillar 3 · diverted from landfill</p>
+        <p style="margin: 2px 0 0; font-size: 12px; color: #4E5D55">Tonggak 3 · tidak dihantar ke tapak pelupusan</p>
       </section>
     </div>
     <section style="background: #FFFFFF; border: 1px solid #DDE3DA; border-radius: 14px; padding: 18px 20px; display: flex; flex-direction: column; gap: 10px">
-      <h2 style="margin: 0; font-size: 16px; font-weight: 700">Spread of school results</h2>
-      <div role="img" aria-label="Reductions for 11 schools range from 9.5% to 24.6%; 8 schools are at or above the 15% gate" style="position: relative; height: 56px">
+      <h2 style="margin: 0; font-size: 16px; font-weight: 700">Taburan keputusan sekolah <span style="font-size: 12px; font-weight: 500; color: #4E5D55">· Spread of school results</span></h2>
+      <div role="img" aria-label="Pengurangan bagi 11 sekolah antara 9.5% hingga 24.6%; 8 sekolah mencapai atau melepasi ambang 15%" style="position: relative; height: 56px">
         <div style="position: absolute; left: 0; right: 0; top: 26px; height: 2px; background: #C9D3C6"></div>
         <div style="position: absolute; left: 50%; top: 6px; height: 42px; border-left: 2px solid #15241D"></div>
         <div style="position: absolute; left: 66.7%; top: 6px; height: 42px; border-left: 2px dashed #15241D"></div>
@@ -78,7 +78,7 @@ th{text-align:left;font-weight:600}
       </div>
       <div style="position: relative; height: 18px; font-size: 12px; color: #4E5D55">
         <span style="position: absolute; left: 0">0%</span>
-        <span style="position: absolute; left: 50%; transform: translateX(-50%); font-weight: 700; color: #15241D">15% gate</span>
+        <span style="position: absolute; left: 50%; transform: translateX(-50%); font-weight: 700; color: #15241D">Ambang 15%</span>
         <span style="position: absolute; left: 66.7%; transform: translateX(-50%)">20%</span>
         <span style="position: absolute; left: 83.3%; transform: translateX(-50%)">25%</span>
         <span style="position: absolute; right: 0">30%</span>
@@ -88,7 +88,7 @@ th{text-align:left;font-weight:600}
       <div style="overflow-x: auto">
         <table style="width: 100%; border-collapse: collapse; font-size: 13px; min-width: 720px">
           <thead>
-            <tr style="color: #4E5D55; border-bottom: 1px solid #DDE3DA"><th style="padding: 12px 6px">School</th><th style="padding: 12px 6px">Level</th><th style="padding: 12px 6px">Baseline g/meal</th><th style="padding: 12px 6px">Now g/meal</th><th style="padding: 12px 6px">Reduction</th><th style="padding: 12px 6px">Data</th><th style="padding: 12px 6px">Status</th></tr>
+            <tr style="color: #4E5D55; border-bottom: 1px solid #DDE3DA"><th style="padding: 12px 6px">Sekolah</th><th style="padding: 12px 6px">Tahap</th><th style="padding: 12px 6px">Garis dasar g/hidangan</th><th style="padding: 12px 6px">Kini g/hidangan</th><th style="padding: 12px 6px">Pengurangan</th><th style="padding: 12px 6px">Data</th><th style="padding: 12px 6px">Status</th></tr>
           </thead>
           <tbody>
             <sc-for list="{{ schools }}" as="s" hint-placeholder-count="12">
@@ -113,19 +113,19 @@ th{text-align:left;font-weight:600}
 class Component extends DCLogic {
   renderVals() {
     const raw = [
-      ['SK Pilot 01', 'Primary', 54, 16.7, 92], ['SK Pilot 02', 'Primary', 61, 21.4, 95],
-      ['SK Pilot 03', 'Primary', 49, 12.1, 88], ['SK Pilot 04', 'Primary', 58, 18.0, 90],
-      ['SK Pilot 05', 'Primary', 52, 9.5, 84],  ['SK Pilot 06', 'Primary', 57, 15.2, 93],
-      ['SK Pilot 07', 'Primary', 63, 24.6, 97], ['SK Pilot 08', 'Primary', 50, 16.4, 86],
-      ['SMK Pilot 09', 'Secondary', 72, 13.0, 89], ['SMK Pilot 10', 'Secondary', 68, 19.3, 91],
-      ['SMK Pilot 11', 'Secondary', 75, 6.8, 71], ['SMK Pilot 12', 'Secondary', 70, 15.5, 87]
+      ['SK Pilot 01', 'Rendah', 54, 16.7, 92], ['SK Pilot 02', 'Rendah', 61, 21.4, 95],
+      ['SK Pilot 03', 'Rendah', 49, 12.1, 88], ['SK Pilot 04', 'Rendah', 58, 18.0, 90],
+      ['SK Pilot 05', 'Rendah', 52, 9.5, 84],  ['SK Pilot 06', 'Rendah', 57, 15.2, 93],
+      ['SK Pilot 07', 'Rendah', 63, 24.6, 97], ['SK Pilot 08', 'Rendah', 50, 16.4, 86],
+      ['SMK Pilot 09', 'Menengah', 72, 13.0, 89], ['SMK Pilot 10', 'Menengah', 68, 19.3, 91],
+      ['SMK Pilot 11', 'Menengah', 75, 6.8, 71], ['SMK Pilot 12', 'Menengah', 70, 15.5, 87]
     ];
     const tagBase = 'display: inline-block; font-size: 12px; font-weight: 700; border-radius: 8px; padding: 4px 8px; ';
     const status = (r, c) => {
-      if (c < 80) return ['Insufficient data', tagBase + 'background: #EEF1EC; color: #4E5D55;'];
-      if (r >= 20) return ['Above target', tagBase + 'background: #1C6B45; color: #FFFFFF;'];
-      if (r >= 15) return ['Passed gate', tagBase + 'background: #E3F0E8; color: #124A2F;'];
-      return ['Below gate', tagBase + 'background: #FBEBDD; color: #7A3606;'];
+      if (c < 80) return ['Data tidak mencukupi', tagBase + 'background: #EEF1EC; color: #4E5D55;'];
+      if (r >= 20) return ['Melepasi sasaran', tagBase + 'background: #1C6B45; color: #FFFFFF;'];
+      if (r >= 15) return ['Melepasi ambang', tagBase + 'background: #E3F0E8; color: #124A2F;'];
+      return ['Di bawah ambang', tagBase + 'background: #FBEBDD; color: #7A3606;'];
     };
     const schools = raw.slice().sort((a, b) => b[3] - a[3]).map(([name, level, base, red, comp]) => {
       const [st, tag] = status(red, comp);
